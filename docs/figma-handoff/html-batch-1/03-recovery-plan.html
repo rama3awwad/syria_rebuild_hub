@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>التوصيات وخطة التعافي — Figma Handoff 1720×960</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: Cairo, sans-serif;
+    width: 1720px;
+    height: 960px;
+    overflow: hidden;
+  }
+  .frame {
+    width: 1720px;
+    height: 960px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+  }
+  /* Navbar — from Navbar.css (beneficiary) */
+  .nav {
+    position: absolute;
+    left: 0; top: 0; width: 1720px; height: 87px;
+    background: #fff;
+    border-bottom: 1px solid #e5ede9;
+  }
+  .brand {
+    position: absolute;
+    left: 1531px; top: 21px; width: 117px; height: 45px;
+  }
+  .brand svg { width: 117px; height: 45px; display: block; }
+  .link {
+    position: absolute;
+    top: 28px; height: 40px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 500; font-size: 23px; color: #627570;
+    text-decoration: none; white-space: nowrap;
+  }
+  .link-home { left: 1321px; width: 74px; }
+  .link-personal { left: 1081px; width: 147px; }
+  .link-property { left: 846px; width: 151px; }
+  .link-services { left: 658px; width: 87px; font-size: 25px; }
+  .link-gis { left: 516px; width: 84px; }
+  .link.is-active {
+    top: 20px; height: 55px;
+    border-radius: 28px;
+    background: #f0f7f4;
+    color: #17665a;
+  }
+  .link-personal.is-active { left: 1055px; width: 197px; }
+  .link-property.is-active { left: 822px; width: 197px; }
+  .link-services.is-active { left: 610px; width: 183px; font-size: 25px; }
+
+  .title {
+    position: absolute; left: 981px; top: 118px; width: 640px;
+    font-weight: 700; font-size: 34px; line-height: 56px;
+    color: #213f3a; text-align: right;
+  }
+  .subtitle {
+    position: absolute; left: 721px; top: 178px; width: 900px;
+    font-weight: 500; font-size: 23px; line-height: 38px;
+    color: #627570; text-align: right;
+  }
+  .btn-solid {
+    border: 0; border-radius: 27px;
+    background: #17665a; color: #fff;
+    font-family: Cairo, sans-serif; font-weight: 700; font-size: 19px;
+    filter: drop-shadow(0px 2px 4px #d0d0d0);
+    cursor: default;
+  }
+  .btn-outline {
+    border-radius: 27px; border: 1px solid #dee8e4; background: #fff;
+    color: #17665a; font-family: Cairo, sans-serif; font-weight: 700; font-size: 19px;
+    cursor: default;
+  }
+  .btn-soft {
+    border-radius: 16px;
+    background: rgba(23,102,90,0.13); border: 1px solid rgba(23,102,90,0.24);
+    color: #17665a; font-family: Cairo, sans-serif; font-weight: 700; font-size: 19px;
+    cursor: default;
+  }
+  .btn-text {
+    border: 0; background: transparent;
+    color: #17665a; font-family: Cairo, sans-serif; font-weight: 700; font-size: 18px;
+    cursor: default;
+  }
+  .pill {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 30px; padding: 0 14px; border-radius: 12px;
+    font-weight: 700; font-size: 14px;
+  }
+  .pill-done { background: #e2efe8; color: #17665a; }
+  .pill-todo { background: #fbf4e7; color: #92651b; }
+  .pill-warn { background: #fbf4e7; color: #92651b; }
+  .pill-mid { background: #f0f6f4; color: #17665a; }
+  .card-border {
+    border: 1px solid #17665a;
+    border-radius: 24px;
+    background: #fff;
+  }
+  .card-soft {
+    border: 1px solid #dee8e4;
+    border-radius: 18px;
+    background: #fff;
+  }
+
+
+  .list { position:absolute; left:420px; top:250px; width:1200px; display:flex; flex-direction:column; gap:14px; }
+  .item {
+    display:flex; flex-direction:row-reverse; align-items:center; gap:18px;
+    min-height:88px; padding:16px 20px; direction:rtl; text-align:right;
+  }
+  .num {
+    width:40px; height:40px; border-radius:50%; background:#f0f6f4; color:#17665a;
+    display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:18px; flex:0 0 auto;
+  }
+  .item-body { flex:1; min-width:0; }
+  .item-title { font-weight:700; font-size:20px; color:#203f38; }
+  .item-desc { margin-top:4px; font-weight:500; font-size:16px; color:#627a72; }
+  .scope {
+    position:absolute; left:520px; top:740px; width:700px; height:52px;
+    display:flex; align-items:center; justify-content:center;
+    background:#f0f6f4; border-radius:12px; color:#17665a; font-weight:600; font-size:16px;
+  }
+  .footer-actions {
+    position:absolute; left:100px; top:820px; width:1520px;
+    display:flex; flex-direction:row-reverse; align-items:center; gap:16px;
+  }
+  .footer-actions button { min-width:230px; height:56px; padding:0 24px; }
+
+</style>
+</head>
+<body>
+  <div class="frame">
+
+    <header class="nav">
+      <div class="brand"><svg
+      class="logo"
+      width="117"
+      height="45"
+      viewBox="0 0 117 45"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        d="M1.4749 43.2C1.25824 43.2 1.0249 43.1917 0.774902 43.175C0.524902 43.1583 0.266569 43.1333 -9.7692e-05 43.1L0.124902 40.25C0.391569 40.2667 0.641569 40.2833 0.874902 40.3C1.1249 40.3167 1.30824 40.325 1.4249 40.325C2.0749 40.325 2.59157 40.0667 2.9749 39.55C3.3749 39.0333 3.5749 38.3083 3.5749 37.375V24.45H6.9249V37.375C6.9249 38.5083 6.69157 39.5167 6.2249 40.4C5.7749 41.2833 5.14157 41.9667 4.3249 42.45C3.50824 42.95 2.55824 43.2 1.4749 43.2ZM14.181 37V34.1H17.031V37H14.181ZM10.856 37V19.325H14.181V37H10.856ZM17.031 37V34.1C17.131 34.1 17.206 34.1333 17.256 34.2C17.3226 34.2667 17.3726 34.3667 17.406 34.5C17.456 34.6333 17.4893 34.7917 17.506 34.975C17.5226 35.1417 17.531 35.3333 17.531 35.55C17.531 35.7667 17.5226 35.9667 17.506 36.15C17.4893 36.3333 17.456 36.4917 17.406 36.625C17.3726 36.7417 17.3226 36.8333 17.256 36.9C17.206 36.9667 17.131 37 17.031 37ZM31.8038 37V34.1H34.4538V37H31.8038ZM17.0288 37C16.9288 37 16.8538 36.9667 16.8038 36.9C16.7371 36.8333 16.6871 36.7417 16.6538 36.625C16.6038 36.4917 16.5705 36.3333 16.5538 36.15C16.5371 35.9667 16.5288 35.7667 16.5288 35.55C16.5288 35.25 16.5455 35 16.5788 34.8C16.6121 34.5833 16.6705 34.4167 16.7538 34.3C16.8205 34.1667 16.9121 34.1 17.0288 34.1V37ZM17.0288 37V34.1H30.0038L28.4788 35.4V30.8C28.4788 29.9 28.3788 29.2 28.1788 28.7C27.9788 28.1833 27.6288 27.825 27.1288 27.625C26.6455 27.4083 25.9705 27.3 25.1038 27.3C24.4205 27.3 23.7455 27.35 23.0788 27.45C22.4288 27.5333 21.9205 27.65 21.5538 27.8L23.6288 25.85C23.5288 26.2333 23.4288 26.7167 23.3288 27.3C23.2455 27.8833 23.1705 28.5083 23.1038 29.175C23.0371 29.825 23.0038 30.4667 23.0038 31.1C23.0038 31.6833 23.0288 32.2917 23.0788 32.925C23.1455 33.5583 23.2121 34.1167 23.2788 34.6C23.3621 35.0833 23.4288 35.4167 23.4788 35.6L20.3038 36.475C20.2371 36.2417 20.1538 35.8583 20.0538 35.325C19.9538 34.7917 19.8621 34.1583 19.7788 33.425C19.7121 32.6917 19.6788 31.9167 19.6788 31.1C19.6788 30.2667 19.7205 29.4667 19.8038 28.7C19.8871 27.9167 19.9788 27.2167 20.0788 26.6C20.1955 25.9667 20.3038 25.4583 20.4038 25.075C20.8038 24.925 21.4288 24.775 22.2788 24.625C23.1288 24.475 24.0705 24.4 25.1038 24.4C26.6038 24.4 27.8455 24.6083 28.8288 25.025C29.8288 25.4417 30.5705 26.1167 31.0538 27.05C31.5538 27.9833 31.8038 29.2417 31.8038 30.825V37H17.0288ZM34.4538 37V34.1C34.5371 34.1 34.6121 34.1333 34.6788 34.2C34.7455 34.2667 34.7955 34.3667 34.8288 34.5C34.8621 34.6333 34.8871 34.7917 34.9038 34.975C34.9371 35.1417 34.9538 35.3333 34.9538 35.55C34.9538 35.7667 34.9371 35.9667 34.9038 36.15C34.8871 36.3333 34.8621 36.4917 34.8288 36.625C34.7955 36.7417 34.7455 36.8333 34.6788 36.9C34.6121 36.9667 34.5371 37 34.4538 37ZM39.1604 36.6C38.3104 35.8 37.6688 34.95 37.2355 34.05C36.8188 33.15 36.6105 32.1917 36.6105 31.175C36.6105 30.1917 36.7938 29.2917 37.1604 28.475C37.5271 27.6417 38.0271 26.925 38.6604 26.325C39.2938 25.725 40.0271 25.2667 40.8605 24.95C41.7104 24.6167 42.6021 24.45 43.5354 24.45C44.0354 24.45 44.5604 24.5 45.1105 24.6C45.6604 24.7 46.1855 24.8333 46.6855 25L45.6855 27.725C45.3354 27.6083 44.9855 27.5167 44.6354 27.45C44.3021 27.3833 43.9771 27.35 43.6604 27.35C42.9271 27.35 42.2771 27.5167 41.7104 27.85C41.1438 28.1667 40.7021 28.6083 40.3854 29.175C40.0854 29.7417 39.9354 30.3917 39.9354 31.125C39.9354 31.7917 40.0688 32.4167 40.3354 33C40.6188 33.5833 41.0188 34.1083 41.5354 34.575L39.1604 36.6ZM34.4604 37V34.1H46.9104V37H34.4604ZM34.4604 37C34.3605 37 34.2854 36.9667 34.2355 36.9C34.1688 36.8333 34.1188 36.7417 34.0854 36.625C34.0354 36.4917 34.0021 36.3333 33.9855 36.15C33.9688 35.9667 33.9604 35.7667 33.9604 35.55C33.9604 35.25 33.9771 35 34.0104 34.8C34.0438 34.5833 34.1021 34.4167 34.1854 34.3C34.2521 34.1667 34.3438 34.1 34.4604 34.1V37ZM51.1636 37V19.325H54.4886V37H51.1636ZM51.3136 44.475C50.9969 44.0917 50.7552 43.725 50.5886 43.375C50.4219 43.025 50.3386 42.65 50.3386 42.25C50.3386 41.6833 50.4886 41.1667 50.7886 40.7C51.0886 40.25 51.4802 39.8917 51.9636 39.625C52.4469 39.375 52.9802 39.25 53.5636 39.25C53.8802 39.25 54.2052 39.2917 54.5386 39.375C54.8719 39.4583 55.1552 39.5833 55.3886 39.75L54.5386 41.275C54.3886 41.1917 54.2386 41.1333 54.0886 41.1C53.9552 41.0833 53.8136 41.075 53.6636 41.075C53.2636 41.075 52.9552 41.175 52.7386 41.375C52.5219 41.5917 52.4136 41.875 52.4136 42.225C52.4136 42.425 52.4552 42.6167 52.5386 42.8C52.6219 42.9833 52.7469 43.1833 52.9136 43.4L51.3136 44.475ZM49.7886 44.675V42.85H55.8386V44.675H49.7886Z"
+        fill="#213F3A"
+      />
+      <rect x="68.1377" width="48" height="44" rx="5" fill="#17665A" />
+      <path
+        d="M105.899 18.5052L97.3369 9.94293C94.7397 7.35236 90.5358 7.35236 87.9385 9.94293L79.3763 18.5052C78.5806 19.2966 78.1346 20.3735 78.1377 21.4958V34.0359C78.1404 35.6728 79.4673 36.9986 81.1042 37H104.171C105.808 36.9987 107.135 35.6728 107.138 34.0359V21.4958C107.141 20.3735 106.695 19.2966 105.899 18.5052ZM103.513 33.375H97.471V29.53C97.471 26.9821 95.4055 24.9166 92.8576 24.9166H92.4178C89.8699 24.9166 87.8044 26.9821 87.8044 29.53V33.375H81.7627V21.4958C81.7631 21.3356 81.8264 21.182 81.9391 21.0681L90.5014 12.5058C91.6809 11.3259 93.5936 11.3257 94.7735 12.5052C94.7737 12.5054 94.7739 12.5056 94.774 12.5058L103.336 21.0681C103.449 21.182 103.512 21.3356 103.513 21.4958V33.375H103.513Z"
+        fill="white"
+      />
+    </svg></div>
+      <a class="link link-home" href="#">الرئيسية</a>
+      <a class="link link-personal" href="#">ملفي الشخصي</a>
+      <a class="link link-property is-active" href="#">معلومات العقار</a>
+      <a class="link link-services" href="#">الخدمات</a>
+      <span class="link link-gis">لوحة GIS</span>
+    </header>
+
+
+    <h1 class="title">التوصيات وخطة التعافي</h1>
+    <p class="subtitle">خطوات عملية مرتبة حسب الأولوية لبدء الترميم</p>
+    <div class="list">
+      <article class="item card-soft"><span class="num">١</span><div class="item-body"><div class="item-title">إصلاح تمديدات المياه</div><div class="item-desc">معالجة التسريبات والأنابيب المتضررة</div></div><span class="pill pill-warn">أولوية عالية</span></article>
+      <article class="item card-soft"><span class="num">٢</span><div class="item-body"><div class="item-title">ترميم ودهان الجدران</div><div class="item-desc">إصلاح الشقوق ثم الدهان</div></div><span class="pill pill-warn">أولوية عالية</span></article>
+      <article class="item card-soft"><span class="num">٣</span><div class="item-body"><div class="item-title">إعادة تأهيل الأرضيات</div><div class="item-desc">استبدال البلاط التالف</div></div><span class="pill pill-mid">أولوية متوسطة</span></article>
+      <article class="item card-soft"><span class="num">٤</span><div class="item-body"><div class="item-title">فحص الشبكة الكهربائية</div><div class="item-desc">تأمين التوصيلات قبل التشغيل الكامل</div></div><span class="pill pill-mid">أولوية متوسطة</span></article>
+    </div>
+    <div class="scope">تقدير أولي للنطاق: أعمال سباكة ودهان</div>
+    <div class="footer-actions">
+      <button class="btn-solid" type="button">انتقل إلى الباقات المناسبة</button>
+      <button class="btn-outline" type="button">العودة لنتيجة التقييم</button>
+    </div>
+
+  </div>
+</body>
+</html>

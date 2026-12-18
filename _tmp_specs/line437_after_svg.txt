@@ -1,0 +1,1562 @@
+ 
+/* Frame 10 */
+
+position: relative;
+width: 1720px;
+height: 960px;
+
+background: #FFFFFF;
+border-radius: 40px;
+
+/* لوحة متابعة الطلبات */
+
+position: absolute;
+width: 1720px;
+height: 872px;
+left: 0px;
+top: 88px;
+
+background: #FFFFFF;
+
+/* إدارة الطلبات */
+
+position: absolute;
+width: 510px;
+height: 54px;
+left: 1110px;
+top: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 34px;
+line-height: 54px;
+/* identical to box height, or 159% */
+text-align: right;
+
+color: #203F38;
+
+/* تابع طلبات عملائك، من أول تواصل حتى تسليم العمل. */
+
+position: absolute;
+width: 720px;
+height: 30px;
+left: 900px;
+top: 94px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #627A72;
+
+/* حالة التوفر */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 272px;
+height: 48px;
+left: 100px;
+top: 52px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 24px;
+
+/* متاح */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 240px;
+top: 20px;
+
+background: #37B326;
+border-radius: 4px;
+
+/* متاح لاستقبال الطلبات */
+
+position: absolute;
+width: 208px;
+height: 30px;
+left: 18px;
+top: 9px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 30px;
+/* identical to box height, or 188% */
+text-align: right;
+
+color: #17665A;
+
+/* angle-small-down 1 */
+
+position: absolute;
+width: 25px;
+height: 26px;
+left: 126px;
+top: 65px;
+
+/* Vector */
+
+position: absolute;
+left: 22.22%;
+right: 15.28%;
+top: 32.14%;
+bottom: 33.81%;
+
+background: #17665A;
+
+/* طلبات جديدة */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 366px;
+height: 116px;
+left: 1254px;
+top: 150px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 18px;
+
+/* طلبات جديدة */
+
+position: absolute;
+width: 222px;
+height: 30px;
+left: 120px;
+top: 18px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #627A72;
+
+/* ٣ */
+
+position: absolute;
+width: 80px;
+height: 56px;
+left: 24px;
+top: 20px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 38px;
+line-height: 56px;
+/* identical to box height, or 147% */
+
+color: #17665A;
+
+/* بانتظار ردّك */
+
+position: absolute;
+width: 230px;
+height: 28px;
+left: 112px;
+top: 63px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #17665A;
+
+/* قيد التنفيذ */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 366px;
+height: 116px;
+left: 868px;
+top: 151px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 18px;
+
+/* قيد التنفيذ */
+
+position: absolute;
+width: 222px;
+height: 30px;
+left: 120px;
+top: 18px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #627A72;
+
+/* ٤ */
+
+position: absolute;
+width: 80px;
+height: 56px;
+left: 24px;
+top: 20px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 38px;
+line-height: 56px;
+/* identical to box height, or 147% */
+
+color: #203F38;
+
+/* أعمال تتابعها الآن */
+
+position: absolute;
+width: 230px;
+height: 28px;
+left: 112px;
+top: 63px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* طلبات مكتملة */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 366px;
+height: 116px;
+left: 477px;
+top: 155px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 18px;
+
+/* طلبات مكتملة */
+
+position: absolute;
+width: 222px;
+height: 30px;
+left: 120px;
+top: 18px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #627A72;
+
+/* ٣ */
+
+position: absolute;
+width: 80px;
+height: 56px;
+left: 24px;
+top: 20px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 38px;
+line-height: 56px;
+/* identical to box height, or 147% */
+
+color: #203F38;
+
+/* تم تسليمها للعملاء */
+
+position: absolute;
+width: 230px;
+height: 28px;
+left: 112px;
+top: 63px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* الطلبات الواردة ومراحل المتابعة */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 1144px;
+height: 526px;
+left: 476px;
+top: 294px;
+
+background: #F0F6F4;
+border: 1px solid #FFFFFF;
+border-radius: 20px;
+
+/* طلبات الخدمة */
+
+position: absolute;
+width: 244px;
+height: 42px;
+left: 876px;
+top: 16px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 42px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #203F38;
+
+/* تصفية الطلبات حسب المرحلة */
+
+position: absolute;
+width: 1096px;
+height: 44px;
+left: 24px;
+top: 74px;
+
+/* فاصل */
+
+position: absolute;
+width: 1096px;
+height: 1px;
+left: 0px;
+top: 43px;
+
+background: #FFFFFF;
+
+/* الكل  ١٢ */
+
+position: absolute;
+width: 146px;
+height: 30px;
+left: 950px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 30px;
+/* identical to box height, or 188% */
+text-align: center;
+
+color: #17665A;
+
+/* التبويب الحالي */
+
+position: absolute;
+width: 146px;
+height: 3px;
+left: 950px;
+top: 41px;
+
+background: #17665A;
+border-radius: 1.5px;
+
+/* جديدة  ٣ */
+
+position: absolute;
+width: 146px;
+height: 30px;
+left: 784px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 30px;
+/* identical to box height, or 188% */
+text-align: center;
+
+color: #627A72;
+
+/* قيد التنفيذ  ٤ */
+
+position: absolute;
+width: 213px;
+height: 30px;
+left: 571px;
+top: -2px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 30px;
+/* identical to box height, or 188% */
+text-align: center;
+
+color: #627A72;
+
+/* مكتملة  ٣ */
+
+position: absolute;
+width: 171px;
+height: 30px;
+left: 409px;
+top: -2px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 30px;
+/* identical to box height, or 188% */
+text-align: center;
+
+color: #627A72;
+
+/* البحث في الطلبات */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 550px;
+height: 44px;
+left: 570px;
+top: 136px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* ابحث باسم العميل أو رقم الطلب */
+
+position: absolute;
+width: 514px;
+height: 30px;
+left: 18px;
+top: 7px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 30px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* كل الخدمات */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 172px;
+height: 44px;
+left: 382px;
+top: 136px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* كل الخدمات */
+
+position: absolute;
+width: 152px;
+height: 28px;
+left: 10px;
+top: 8px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* الأحدث أولاً */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 172px;
+height: 44px;
+left: 194px;
+top: 136px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* الأحدث أولاً */
+
+position: absolute;
+width: 152px;
+height: 28px;
+left: 10px;
+top: 8px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* عناوين الأعمدة */
+
+position: absolute;
+width: 1142px;
+height: 40px;
+left: 1px;
+top: 198px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+/* الطلب والخدمة */
+
+position: absolute;
+width: 270px;
+height: 28px;
+left: 846px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* صاحب الطلب */
+
+position: absolute;
+width: 101px;
+height: 28px;
+left: 661px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* حالة الطلب */
+
+position: absolute;
+width: 131px;
+height: 28px;
+left: 388px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* تاريخ الاستلام */
+
+position: absolute;
+width: 156px;
+height: 28px;
+left: 204px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* REQ-1048 / دهان شقة سكنية */
+
+position: absolute;
+width: 1142px;
+height: 60px;
+left: 1px;
+top: 238px;
+
+background: #F0F6F4;
+
+/* دهان شقة سكنية */
+
+position: absolute;
+width: 272px;
+height: 28px;
+left: 844px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 17px;
+line-height: 28px;
+/* identical to box height, or 165% */
+text-align: right;
+
+color: #203F38;
+
+/* أحمد أبو سالم */
+
+position: absolute;
+width: 181px;
+height: 28px;
+left: 588px;
+top: 3px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #203F38;
+
+/* غزة · الرمال */
+
+position: absolute;
+width: 73px;
+height: 22px;
+left: 690px;
+top: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: center;
+
+color: #627A72;
+
+/* طلب جديد */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 170px;
+height: 27px;
+left: 401px;
+top: 18px;
+
+background: #FBF4E7;
+border-radius: 13.5px;
+
+/* طلب جديد */
+
+width: 158px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #92651B;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اليوم، ١٠:٣٠ ص */
+
+position: absolute;
+width: 164px;
+height: 28px;
+left: 198px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #203F38;
+
+/* منذ ساعتين */
+
+position: absolute;
+width: 164px;
+height: 22px;
+left: 198px;
+top: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: right;
+
+color: #627A72;
+
+/* عرض الطلب */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 146px;
+height: 40px;
+left: 24px;
+top: 6px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* عرض الطلب */
+
+position: absolute;
+width: 126px;
+height: 28px;
+left: 10px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* REQ-1045 / صيانة تمديدات المياه */
+
+position: absolute;
+width: 1142px;
+height: 60px;
+left: 1px;
+top: 298px;
+
+/* فاصل */
+
+position: absolute;
+width: 1094px;
+height: 1px;
+left: 24px;
+top: 0px;
+
+background: #FFFFFF;
+
+/* صيانة تمديدات المياه */
+
+position: absolute;
+width: 272px;
+height: 28px;
+left: 844px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 17px;
+line-height: 28px;
+/* identical to box height, or 165% */
+text-align: right;
+
+color: #203F38;
+
+/* محمود النجار */
+
+position: absolute;
+width: 181px;
+height: 28px;
+left: 588px;
+top: 3px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #203F38;
+
+/* غزة · تل الهوى */
+
+position: absolute;
+width: 78px;
+height: 22px;
+left: 685px;
+top: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: center;
+
+color: #627A72;
+
+/* بانتظار التأكيد */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 170px;
+height: 27px;
+left: 401px;
+top: 20px;
+
+background: #F0F3F6;
+border-radius: 13.5px;
+
+/* بانتظار التأكيد */
+
+width: 158px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #5B6D7D;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* أمس، ٣:١٥ م */
+
+position: absolute;
+width: 164px;
+height: 28px;
+left: 198px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #203F38;
+
+/* ٢٦ نوفمبر */
+
+position: absolute;
+width: 164px;
+height: 22px;
+left: 198px;
+top: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: right;
+
+color: #627A72;
+
+/* عرض الطلب */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 146px;
+height: 40px;
+left: 24px;
+top: 10px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* عرض الطلب */
+
+position: absolute;
+width: 126px;
+height: 28px;
+left: 10px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* REQ-1039 / تركيب بلاط أرضيات */
+
+position: absolute;
+width: 1142px;
+height: 60px;
+left: 1px;
+top: 358px;
+
+/* فاصل */
+
+position: absolute;
+width: 1094px;
+height: 1px;
+left: 24px;
+top: 0px;
+
+background: #FFFFFF;
+
+/* تركيب بلاط أرضيات */
+
+position: absolute;
+width: 272px;
+height: 28px;
+left: 844px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 17px;
+line-height: 28px;
+/* identical to box height, or 165% */
+text-align: right;
+
+color: #203F38;
+
+/* سارة حمدان */
+
+position: absolute;
+width: 181px;
+height: 28px;
+left: 588px;
+top: 3px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #203F38;
+
+/* غزة · النصر */
+
+position: absolute;
+width: 60px;
+height: 22px;
+left: 703px;
+top: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: center;
+
+color: #627A72;
+
+/* قيد التنفيذ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 170px;
+height: 27px;
+left: 401px;
+top: 17px;
+
+background: #F0F7F4;
+border-radius: 13.5px;
+
+/* قيد التنفيذ */
+
+width: 158px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* ٢٤ نوفمبر */
+
+position: absolute;
+width: 164px;
+height: 28px;
+left: 198px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #203F38;
+
+/* منذ ٣ أيام */
+
+position: absolute;
+width: 164px;
+height: 22px;
+left: 198px;
+top: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: right;
+
+color: #627A72;
+
+/* عرض الطلب */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 146px;
+height: 40px;
+left: 24px;
+top: 10px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* عرض الطلب */
+
+position: absolute;
+width: 126px;
+height: 28px;
+left: 10px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* REQ-1032 / دهان غرفة معيشة */
+
+position: absolute;
+width: 1142px;
+height: 60px;
+left: 1px;
+top: 418px;
+
+/* فاصل */
+
+position: absolute;
+width: 1094px;
+height: 1px;
+left: 24px;
+top: 0px;
+
+background: #FFFFFF;
+
+/* دهان غرفة معيشة */
+
+position: absolute;
+width: 272px;
+height: 28px;
+left: 844px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 17px;
+line-height: 28px;
+/* identical to box height, or 165% */
+text-align: right;
+
+color: #203F38;
+
+/* خالد المصري */
+
+position: absolute;
+width: 181px;
+height: 28px;
+left: 588px;
+top: 3px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #203F38;
+
+/* غزة · الصبرة */
+
+position: absolute;
+width: 63px;
+height: 22px;
+left: 706px;
+top: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: center;
+
+color: #627A72;
+
+/* مكتمل */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 170px;
+height: 27px;
+left: 401px;
+top: 18px;
+
+background: #F0F7F4;
+border-radius: 13.5px;
+
+/* مكتمل */
+
+width: 158px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* ٢٢ نوفمبر */
+
+position: absolute;
+width: 164px;
+height: 28px;
+left: 198px;
+top: 4px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 28px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #203F38;
+
+/* منذ ٥ أيام */
+
+position: absolute;
+width: 164px;
+height: 22px;
+left: 198px;
+top: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 22px;
+/* identical to box height, or 183% */
+text-align: right;
+
+color: #627A72;
+
+/* عرض الطلب */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 146px;
+height: 40px;
+left: 24px;
+top: 10px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+border-radius: 12px;
+
+/* عرض الطلب */
+
+position: absolute;
+width: 126px;
+height: 28px;
+left: 10px;
+top: 6px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* فاصل */
+
+position: absolute;
+width: 1096px;
+height: 1px;
+left: 24px;
+top: 478px;
+
+background: #FFFFFF;
+
+/* تُعرض الطلبات المطابقة لخدماتك المسجّلة فقط */
+
+position: absolute;
+width: 416px;
+height: 24px;
+left: 704px;
+top: 487px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 24px;
+/* identical to box height, or 200% */
+text-align: right;
+
+color: #627A72;
+
+/* Rectangle 36 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 1720px;
+height: 87px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #FFFFFF;
+box-shadow: 0px 0px 1px 1px #D0D0D0;
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 137px;
+height: 55px;
+left: 803px;
+top: 20px;
+
+background: #F0F7F4;
+border-radius: 28px;
+
+/* طلباتي */
+
+position: absolute;
+width: 71px;
+height: 40px;
+left: 836px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #17665A;
+
+/* الرئيسية */
+
+position: absolute;
+width: 74px;
+height: 40px;
+left: 1321px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 23px;
+line-height: 40px;
+/* identical to box height, or 174% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #627570;
+
+/* إعمار */
+
+position: absolute;
+width: 57px;
+height: 40px;
+left: 1505px;
+top: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+/* لوحة GIS */
+
+position: absolute;
+width: 84px;
+height: 40px;
+left: 620px;
+top: 27px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 23px;
+line-height: 40px;
+/* identical to box height, or 174% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #627570;
+
+/* ملفي الشخصي */
+
+position: absolute;
+width: 147px;
+height: 40px;
+left: 1081px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 23px;
+line-height: 40px;
+/* identical to box height, or 174% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #627A72;
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 48px;
+height: 44px;
+left: 1573px;
+top: 22px;
+
+background: #17665A;
+border-radius: 5px;
+
+/* Group */
+
+position: absolute;
+left: 92.03%;
+right: 6.28%;
+top: 3.12%;
+bottom: 93.85%;
+
+/* Vector */
+
+position: absolute;
+left: 92.03%;
+right: 6.28%;
+top: 3.12%;
+bottom: 93.85%;
+
+background: #FFFFFF;
+
+/* حساب مقدم الخدمة */
+
+position: absolute;
+width: 242px;
+height: 54px;
+left: 100px;
+top: 17px;
+
+/* ورشة المعلم */
+
+position: absolute;
+width: 172px;
+height: 28px;
+left: 58px;
+top: 0px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 28px;
+/* identical to box height, or 165% */
+text-align: right;
+
+color: #203F38;
+
+/* حساب مقدم خدمة */
+
+position: absolute;
+width: 172px;
+height: 22px;
+left: 58px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 22px;
+/* identical to box height, or 169% */
+text-align: right;
+
+color: #627A72; 
+
+أخبرني ماذا سنفعل الآن
+</user_query>

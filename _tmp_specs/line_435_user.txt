@@ -1,0 +1,5204 @@
+<timestamp>Tuesday, Dec 1, 2026, 9:30 PM (UTC+3)</timestamp>
+<user_query>
+/* ملف_شخصي_للمقدم_الخبرة */
+
+position: relative;
+width: 1720px;
+height: 1087px;
+
+background: #FFFFFF;
+border-radius: 40px;
+
+/* Rectangle 36 */
+
+position: absolute;
+width: 1720px;
+height: 87px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 0px 1px 1px #D0D0D0;
+
+/* الرئيسية */
+
+position: absolute;
+width: 81px;
+height: 40px;
+left: 1318px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #D0D0D0;
+
+/* إعمار */
+
+position: absolute;
+width: 57px;
+height: 40px;
+left: 1505px;
+top: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+/* لوحة GIS */
+
+position: absolute;
+width: 91px;
+height: 40px;
+left: 637px;
+top: 27px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #D0D0D0;
+
+/* طلباتي */
+
+position: absolute;
+width: 71px;
+height: 40px;
+left: 857px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #D0D0D0;
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 197px;
+height: 55px;
+left: 1055px;
+top: 20px;
+
+background: #F0F6F4;
+border-radius: 30px;
+
+/* ملفي الشخصي */
+
+position: absolute;
+width: 160px;
+height: 40px;
+left: 1074px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #17665A;
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 48px;
+height: 44px;
+left: 1573px;
+top: 22px;
+
+background: #17665A;
+border-radius: 5px;
+
+/* Group */
+
+position: absolute;
+left: 91.98%;
+right: 6.34%;
+top: 2.76%;
+bottom: 94.4%;
+
+/* Vector */
+
+position: absolute;
+left: 91.98%;
+right: 6.34%;
+top: 2.76%;
+bottom: 94.4%;
+
+background: #FFFFFF;
+
+/* المعلومات الشخصية */
+
+position: absolute;
+width: 520px;
+height: 44px;
+left: 1101px;
+top: 118px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 30px;
+line-height: 40px;
+/* or 133% */
+display: flex;
+align-items: center;
+text-align: right;
+
+color: #000000;
+
+/* أدخل معلوماتك لنستطيع التواصل معك بوضوح */
+
+position: absolute;
+width: 476px;
+height: 40px;
+left: 1145px;
+top: 174px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #777676;
+
+/* نموذج المعلومات الشخصية وفريق الورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 28px;
+
+position: absolute;
+width: 1520px;
+height: 665px;
+left: 100px;
+top: 250px;
+
+/* بيانات الورشة — حالة صاحب ورشة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 14px;
+
+width: 940px;
+height: 666px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 18px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* عنوان قسم الورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 892px;
+height: 52px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* + إضافة فرد */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 160px;
+height: 44px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* + إضافة فرد */
+
+width: 140px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* تعريف القسم */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 712px;
+height: 56px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* معلومات الورشة والفريق */
+
+width: 712px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* لصاحب الورشة: أضف أفراد فريقك وحدد خدمات كل فرد. */
+
+width: 712px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الورشة وعدد الأفراد */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 20px;
+
+width: 892px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* عدد أفراد الورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 252px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* عدد الأفراد * */
+
+width: 252px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* تحديد عدد الأفراد */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 6px;
+
+width: 252px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* − */
+
+width: 44px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* ٢ */
+
+width: 152px;
+height: 33px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 21px;
+line-height: 33px;
+/* identical to box height, or 157% */
+text-align: center;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* + */
+
+width: 44px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* اسم الورشة * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 620px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الورشة * */
+
+width: 620px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل اسم الورشة * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 620px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل اسم الورشة */
+
+width: 596px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* بيانات الفرد ١ */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 10px;
+
+width: 892px;
+height: 160px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* معلومات الفرد ١ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 860px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 230px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+width: 230px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل رقم الهاتف */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 230px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* 09XX XXX XXX */
+
+width: 206px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 490px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+width: 490px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل اسم الفرد * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 490px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل الاسم الكامل */
+
+width: 466px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الفرد */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+width: 108px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* الفرد */
+
+width: 108px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الترقيم */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 108px;
+height: 36px;
+
+background: #F0F6F4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* ١ */
+
+width: 90px;
+height: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 32px;
+/* identical to box height, or 160% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختصاصات الفرد ١ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 860px;
+height: 32px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أخرى */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 74px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* أخرى */
+
+width: 66px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نجارة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 82px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* نجارة */
+
+width: 74px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* كهرباء */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 94px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* كهرباء */
+
+width: 86px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* بلاط */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 86px;
+height: 32px;
+
+background: #F0F6F4;
+border: 1px solid #B9D6CE;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* ✓  بلاط */
+
+width: 78px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* سباكة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 100px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* سباكة */
+
+width: 92px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* دهان */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 92px;
+height: 32px;
+
+background: #F0F6F4;
+border: 1px solid #B9D6CE;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+/* ✓  دهان */
+
+width: 84px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الاختصاصات * */
+
+width: 272px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+/* بيانات الفرد ٢ */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 10px;
+
+width: 892px;
+height: 160px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* معلومات الفرد ٢ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 860px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 230px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+width: 230px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل رقم الهاتف */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 230px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* 09XX XXX XXX */
+
+width: 206px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 490px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+width: 490px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل اسم الفرد * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 490px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل الاسم الكامل */
+
+width: 466px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الفرد */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+width: 108px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* الفرد */
+
+width: 108px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الترقيم */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 108px;
+height: 36px;
+
+background: #F0F6F4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* ٢ */
+
+width: 90px;
+height: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 32px;
+/* identical to box height, or 160% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختصاصات الفرد ٢ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 860px;
+height: 32px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أخرى */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 74px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* أخرى */
+
+width: 66px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نجارة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 82px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* نجارة */
+
+width: 74px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* كهرباء */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 94px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* كهرباء */
+
+width: 86px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* بلاط */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 86px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* بلاط */
+
+width: 78px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* سباكة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 100px;
+height: 32px;
+
+background: #F0F6F4;
+border: 1px solid #B9D6CE;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* ✓  سباكة */
+
+width: 92px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* دهان */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 92px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+/* دهان */
+
+width: 84px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الاختصاصات * */
+
+width: 272px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+/* يمكن اختيار أكثر من اختصاص لكل فرد. */
+
+width: 892px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* بيانات المستخدم */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 552px;
+height: 666px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 18px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* بياناتك الأساسية */
+
+width: 504px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نوع الحساب */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 74px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* نوع الحساب */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختيار نوع الحساب */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 4px;
+gap: 8px;
+
+width: 504px;
+height: 44px;
+
+background: #F0F6F4;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* صاحب ورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 244px;
+height: 36px;
+
+background: #17665A;
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* صاحب ورشة */
+
+width: 224px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* مستخدم */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 244px;
+height: 36px;
+
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* مستخدم */
+
+width: 224px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الاسم الكامل * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* الاسم الكامل * */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل الاسم الكامل * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل اسمك الكامل */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* رقم الهاتف * */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل رقم الهاتف * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* 09XX XXX XXX */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* المدينة والمنطقة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* المنطقة */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 244px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* المنطقة */
+
+width: 244px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل المنطقة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 244px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل المنطقة */
+
+width: 220px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* المدينة * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 244px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* المدينة * */
+
+width: 244px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل المدينة * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 244px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* ⌄ */
+
+width: 20px;
+height: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 32px;
+/* identical to box height, or 160% */
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختر المدينة */
+
+width: 200px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل العنوان التفصيلي */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* الشارع، الحي، أقرب نقطة دالة */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل العنوان التفصيلي */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* الشارع، الحي، أقرب نقطة دالة */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حفظ المعلومات */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 1520px;
+height: 64px;
+left: 100px;
+top: 958px;
+
+/* حفظ المعلومات */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 170px;
+height: 52px;
+
+background: #17665A;
+border-radius: 27px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حفظ المعلومات */
+
+width: 284px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* إلغاء */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 144px;
+height: 52px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 27px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* إلغاء */
+
+width: 124px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* تُستخدم معلومات التواصل لتنسيق طلبات الخدمات فقط. */
+
+width: 1159px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0; /* ملف_شخصي_للمستفيدِِِ2 */
+
+position: relative;
+width: 1720px;
+height: 1087px;
+
+background: #FFFFFF;
+border-radius: 40px;
+
+/* Rectangle 36 */
+
+position: absolute;
+width: 1720px;
+height: 87px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 0px 1px 1px #D0D0D0;
+
+/* الرئيسية */
+
+position: absolute;
+width: 81px;
+height: 40px;
+left: 1318px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #D0D0D0;
+
+/* إعمار */
+
+position: absolute;
+width: 57px;
+height: 40px;
+left: 1505px;
+top: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+/* لوحة GIS */
+
+position: absolute;
+width: 91px;
+height: 40px;
+left: 637px;
+top: 27px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #D0D0D0;
+
+/* طلباتي */
+
+position: absolute;
+width: 71px;
+height: 40px;
+left: 857px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #D0D0D0;
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 197px;
+height: 55px;
+left: 1055px;
+top: 20px;
+
+background: #F0F6F4;
+border-radius: 30px;
+
+/* ملفي الشخصي */
+
+position: absolute;
+width: 160px;
+height: 40px;
+left: 1074px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #17665A;
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 48px;
+height: 44px;
+left: 1573px;
+top: 22px;
+
+background: #17665A;
+border-radius: 5px;
+
+/* Group */
+
+position: absolute;
+left: 91.98%;
+right: 6.34%;
+top: 2.76%;
+bottom: 94.4%;
+
+/* Vector */
+
+position: absolute;
+left: 91.98%;
+right: 6.34%;
+top: 2.76%;
+bottom: 94.4%;
+
+background: #FFFFFF;
+
+/* المعلومات الشخصية */
+
+position: absolute;
+width: 520px;
+height: 44px;
+left: 1101px;
+top: 118px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 30px;
+line-height: 40px;
+/* or 133% */
+display: flex;
+align-items: center;
+text-align: right;
+
+color: #000000;
+
+/* أدخل معلوماتك لنستطيع التواصل معك بوضوح */
+
+position: absolute;
+width: 476px;
+height: 40px;
+left: 1145px;
+top: 174px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 25px;
+line-height: 40px;
+/* identical to box height, or 160% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #777676;
+
+/* نموذج المعلومات الشخصية وفريق الورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 28px;
+
+position: absolute;
+width: 1520px;
+height: 665px;
+left: 100px;
+top: 250px;
+
+/* بيانات الورشة — حالة صاحب ورشة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 14px;
+
+width: 940px;
+height: 666px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 18px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* عنوان قسم الورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 892px;
+height: 52px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* + إضافة فرد */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 160px;
+height: 44px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* + إضافة فرد */
+
+width: 140px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* تعريف القسم */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 712px;
+height: 56px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* معلومات الورشة والفريق */
+
+width: 712px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* لصاحب الورشة: أضف أفراد فريقك وحدد خدمات كل فرد. */
+
+width: 712px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الورشة وعدد الأفراد */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 20px;
+
+width: 892px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* عدد أفراد الورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 252px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* عدد الأفراد * */
+
+width: 252px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* تحديد عدد الأفراد */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 6px;
+
+width: 252px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* − */
+
+width: 44px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* ٢ */
+
+width: 152px;
+height: 33px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 21px;
+line-height: 33px;
+/* identical to box height, or 157% */
+text-align: center;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* + */
+
+width: 44px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* اسم الورشة * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 620px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الورشة * */
+
+width: 620px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل اسم الورشة * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 620px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل اسم الورشة */
+
+width: 596px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* بيانات الفرد ١ */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 10px;
+
+width: 892px;
+height: 160px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* معلومات الفرد ١ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 860px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 230px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+width: 230px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل رقم الهاتف */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 230px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* 09XX XXX XXX */
+
+width: 206px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 490px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+width: 490px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل اسم الفرد * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 490px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل الاسم الكامل */
+
+width: 466px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الفرد */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+width: 108px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* الفرد */
+
+width: 108px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الترقيم */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 108px;
+height: 36px;
+
+background: #F0F6F4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* ١ */
+
+width: 90px;
+height: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 32px;
+/* identical to box height, or 160% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختصاصات الفرد ١ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 860px;
+height: 32px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أخرى */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 74px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* أخرى */
+
+width: 66px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نجارة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 82px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* نجارة */
+
+width: 74px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نجارة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 82px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* نجارة */
+
+width: 74px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* كهرباء */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 94px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* كهرباء */
+
+width: 86px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* بلاط */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 86px;
+height: 32px;
+
+background: #F0F6F4;
+border: 1px solid #B9D6CE;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* ✓  بلاط */
+
+width: 78px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* سباكة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 100px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+/* سباكة */
+
+width: 92px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* دهان */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 92px;
+height: 32px;
+
+background: #F0F6F4;
+border: 1px solid #B9D6CE;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+/* ✓  دهان */
+
+width: 84px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الاختصاصات * */
+
+width: 115px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+/* بيانات الفرد ٢ */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 16px;
+gap: 10px;
+
+width: 892px;
+height: 216px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* معلومات الفرد ٢ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 860px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 230px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف */
+
+width: 230px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل رقم الهاتف */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 12px;
+
+width: 230px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* 09XX XXX XXX */
+
+width: 206px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 490px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* اسم الفرد * */
+
+width: 490px;
+height: 24px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل اسم الفرد * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 490px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل الاسم الكامل */
+
+width: 466px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الفرد */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+width: 108px;
+height: 70px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* الفرد */
+
+width: 108px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الترقيم */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 108px;
+height: 36px;
+
+background: #F0F6F4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* ٢ */
+
+width: 90px;
+height: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 32px;
+/* identical to box height, or 160% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختصاصات الفرد ٢ */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 860px;
+height: 32px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أخرى */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 74px;
+height: 32px;
+
+background: #F0F6F4;
+border: 1px solid #B9D6CE;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* أخرى */
+
+width: 66px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نجارة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 82px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* نجارة */
+
+width: 74px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نجارة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 82px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* نجارة */
+
+width: 74px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* كهرباء */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 94px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* كهرباء */
+
+width: 86px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* بلاط */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 86px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* بلاط */
+
+width: 78px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* سباكة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 100px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+/* ✓  سباكة */
+
+width: 92px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* دهان */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 92px;
+height: 32px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+/* دهان */
+
+width: 84px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: center;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الاختصاصات * */
+
+width: 118px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 29px;
+/* or 171% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+/* حقل اسم الفرد * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 12px;
+
+width: 697px;
+height: 40px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* أدخل الاسم الكامل */
+
+width: 178px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* يمكن اختيار أكثر من اختصاص لكل فرد. */
+
+width: 892px;
+height: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+/* identical to box height, or 175% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* بيانات المستخدم */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 552px;
+height: 666px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 18px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* بياناتك الأساسية */
+
+width: 504px;
+height: 36px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* نوع الحساب */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 74px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* نوع الحساب */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختيار نوع الحساب */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 4px;
+gap: 8px;
+
+width: 504px;
+height: 44px;
+
+background: #F0F6F4;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* صاحب ورشة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 244px;
+height: 36px;
+
+background: #17665A;
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* صاحب ورشة */
+
+width: 224px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* مستخدم */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 244px;
+height: 36px;
+
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* مستخدم */
+
+width: 224px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* الاسم الكامل * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+/* الاسم الكامل * */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل الاسم الكامل * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل اسمك الكامل */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* رقم الهاتف * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+/* رقم الهاتف * */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل رقم الهاتف * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* 09XX XXX XXX */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* المدينة والمنطقة */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+/* المنطقة */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 244px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* المنطقة */
+
+width: 244px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل المنطقة */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 244px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* أدخل المنطقة */
+
+width: 220px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* المدينة * */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 244px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* المدينة * */
+
+width: 244px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل المدينة * */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 244px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* ⌄ */
+
+width: 20px;
+height: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 32px;
+/* identical to box height, or 160% */
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* اختر المدينة */
+
+width: 200px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل العنوان التفصيلي */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* الشارع، الحي، أقرب نقطة دالة */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+width: 504px;
+height: 82px;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+/* العنوان التفصيلي */
+
+width: 504px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #203B35;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حقل العنوان التفصيلي */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px;
+
+width: 504px;
+height: 46px;
+
+background: #FAFCFB;
+border: 1px solid #DEE8E4;
+border-radius: 9px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* الشارع، الحي، أقرب نقطة دالة */
+
+width: 480px;
+height: 30px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 30px;
+/* identical to box height, or 167% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حفظ المعلومات */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 1520px;
+height: 64px;
+left: 100px;
+top: 961px;
+
+/* حفظ المعلومات */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 170px;
+height: 52px;
+
+background: #17665A;
+border-radius: 27px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* حفظ المعلومات */
+
+width: 284px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* إلغاء */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 144px;
+height: 52px;
+
+background: #FFFFFF;
+border: 1px solid #DEE8E4;
+border-radius: 27px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* إلغاء */
+
+width: 124px;
+height: 31px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 19px;
+line-height: 31px;
+/* identical to box height, or 163% */
+text-align: center;
+
+color: #17665A;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* تُستخدم معلومات التواصل لتنسيق طلبات الخدمات فقط. */
+
+width: 1159px;
+height: 29px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 500;
+font-size: 17px;
+line-height: 29px;
+/* identical to box height, or 171% */
+text-align: right;
+
+color: #6B7975;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0; 
+هل هاتين الصفحتين نفسهما؟
+</user_query>

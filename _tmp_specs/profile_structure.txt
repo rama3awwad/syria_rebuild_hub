@@ -1,0 +1,217 @@
+ملف_شخصي_للمقدم_الخبرة | {'width': '1720px', 'height': '1087px', 'background': '#FFFFFF', 'border-radius': '40px'}
+Rectangle 36 | {'width': '1720px', 'height': '87px', 'left': '0px', 'top': '0px', 'background': '#FFFFFF'}
+الرئيسية | {'width': '81px', 'height': '40px', 'left': '1318px', 'top': '28px', 'font-size': '25px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#D0D0D0', 'display': 'flex'}
+إعمار | {'width': '57px', 'height': '40px', 'left': '1505px', 'top': '30px', 'font-size': '25px', 'font-weight': '700'}
+identical to box height, or 160% | {'color': '#000000', 'display': 'flex'}
+لوحة GIS | {'width': '91px', 'height': '40px', 'left': '637px', 'top': '27px', 'font-size': '25px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#D0D0D0', 'display': 'flex'}
+طلباتي | {'width': '71px', 'height': '40px', 'left': '857px', 'top': '28px', 'font-size': '25px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#D0D0D0', 'display': 'flex'}
+Rectangle 37 | {'width': '197px', 'height': '55px', 'left': '1055px', 'top': '20px', 'background': '#F0F6F4', 'border-radius': '30px'}
+ملفي الشخصي | {'width': '160px', 'height': '40px', 'left': '1074px', 'top': '28px', 'font-size': '25px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#17665A', 'display': 'flex'}
+Rectangle 38 | {'width': '48px', 'height': '44px', 'left': '1573px', 'top': '22px', 'background': '#17665A', 'border-radius': '5px'}
+Group | {'left': '91.98%', 'top': '2.76%'}
+Vector | {'left': '91.98%', 'top': '2.76%', 'background': '#FFFFFF'}
+المعلومات الشخصية | {'width': '520px', 'height': '44px', 'left': '1101px', 'top': '118px', 'font-size': '30px', 'font-weight': '500'}
+or 133% | {'color': '#000000', 'display': 'flex'}
+أدخل معلوماتك لنستطيع التواصل معك بوضوح | {'width': '476px', 'height': '40px', 'left': '1145px', 'top': '174px', 'font-size': '25px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#777676', 'display': 'flex'}
+نموذج المعلومات الشخصية وفريق الورشة | {}
+Auto layout | {'width': '1520px', 'height': '665px', 'left': '100px', 'top': '250px', 'gap': '28px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+بيانات الورشة — حالة صاحب ورشة | {}
+Auto layout | {'width': '940px', 'height': '666px', 'gap': '14px', 'padding': '24px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '18px', 'display': 'flex', 'flex-direction': 'column'}
+عنوان قسم الورشة | {}
+Auto layout | {'width': '892px', 'height': '52px', 'gap': '20px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
++ إضافة فرد | {}
+Auto layout | {'width': '160px', 'height': '44px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '10px', 'display': 'flex', 'flex-direction': 'row'}
++ إضافة فرد | {'width': '140px', 'height': '31px', 'font-size': '19px', 'font-weight': '700'}
+identical to box height, or 163% | {'color': '#17665A'}
+Auto layout | {'width': '712px', 'height': '56px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+معلومات الورشة والفريق | {'width': '712px', 'height': '36px', 'font-size': '24px', 'font-weight': '700'}
+identical to box height, or 150% | {'color': '#203B35'}
+لصاحب الورشة: أضف أفراد فريقك وحدد خدمات كل فرد. | {'width': '712px', 'height': '29px', 'font-size': '17px', 'font-weight': '500'}
+identical to box height, or 171% | {'color': '#6B7975'}
+اسم الورشة وعدد الأفراد | {}
+Auto layout | {'width': '892px', 'height': '82px', 'gap': '20px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+عدد أفراد الورشة | {}
+Auto layout | {'width': '252px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 167% | {'color': '#203B35'}
+Auto layout | {'width': '252px', 'height': '46px', 'padding': '6px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+− | {'width': '44px', 'height': '36px', 'font-size': '24px', 'font-weight': '700'}
+identical to box height, or 150% | {'color': '#17665A'}
+٢ | {'width': '152px', 'height': '33px', 'font-size': '21px', 'font-weight': '700'}
+identical to box height, or 157% | {'color': '#203B35'}
++ | {'width': '44px', 'height': '36px', 'font-size': '24px', 'font-weight': '700'}
+identical to box height, or 150% | {'color': '#17665A'}
+Auto layout | {'width': '620px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 167% | {'color': '#203B35'}
+Auto layout | {'width': '620px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+أدخل اسم الورشة | {'width': '596px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+بيانات الفرد ١ | {}
+Auto layout | {'width': '892px', 'height': '160px', 'gap': '10px', 'padding': '16px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '12px', 'display': 'flex', 'flex-direction': 'column'}
+معلومات الفرد ١ | {}
+Auto layout | {'width': '860px', 'height': '70px', 'gap': '16px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+رقم الهاتف | {}
+Auto layout | {'width': '230px', 'height': '70px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+رقم الهاتف | {'width': '230px', 'height': '24px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 150% | {'color': '#203B35'}
+حقل رقم الهاتف | {}
+Auto layout | {'width': '230px', 'height': '40px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+09XX XXX XXX | {'width': '206px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+Auto layout | {'width': '490px', 'height': '70px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 150% | {'color': '#203B35'}
+Auto layout | {'width': '490px', 'height': '40px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+أدخل الاسم الكامل | {'width': '466px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+رقم الفرد | {}
+Auto layout | {'width': '108px', 'height': '70px', 'gap': '3px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+الفرد | {'width': '108px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '108px', 'height': '36px', 'padding': '0px', 'background': '#F0F6F4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+١ | {'width': '90px', 'height': '32px', 'font-size': '20px', 'font-weight': '700'}
+identical to box height, or 160% | {'color': '#17665A'}
+اختصاصات الفرد ١ | {}
+Auto layout | {'width': '860px', 'height': '32px', 'gap': '10px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+Auto layout | {'width': '74px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+أخرى | {'width': '66px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '82px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+نجارة | {'width': '74px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '94px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+كهرباء | {'width': '86px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '86px', 'height': '32px', 'padding': '0px', 'background': '#F0F6F4', 'border': '1px solid #B9D6CE', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+✓  بلاط | {'width': '78px', 'height': '28px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+Auto layout | {'width': '100px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+سباكة | {'width': '92px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '92px', 'height': '32px', 'padding': '0px', 'background': '#F0F6F4', 'border': '1px solid #B9D6CE', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+✓  دهان | {'width': '84px', 'height': '28px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+identical to box height, or 171% | {'color': '#203B35'}
+بيانات الفرد ٢ | {}
+Auto layout | {'width': '892px', 'height': '160px', 'gap': '10px', 'padding': '16px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '12px', 'display': 'flex', 'flex-direction': 'column'}
+معلومات الفرد ٢ | {}
+Auto layout | {'width': '860px', 'height': '70px', 'gap': '16px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+رقم الهاتف | {}
+Auto layout | {'width': '230px', 'height': '70px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+رقم الهاتف | {'width': '230px', 'height': '24px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 150% | {'color': '#203B35'}
+حقل رقم الهاتف | {}
+Auto layout | {'width': '230px', 'height': '40px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+09XX XXX XXX | {'width': '206px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+Auto layout | {'width': '490px', 'height': '70px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 150% | {'color': '#203B35'}
+Auto layout | {'width': '490px', 'height': '40px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+أدخل الاسم الكامل | {'width': '466px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+رقم الفرد | {}
+Auto layout | {'width': '108px', 'height': '70px', 'gap': '3px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+الفرد | {'width': '108px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '108px', 'height': '36px', 'padding': '0px', 'background': '#F0F6F4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+٢ | {'width': '90px', 'height': '32px', 'font-size': '20px', 'font-weight': '700'}
+identical to box height, or 160% | {'color': '#17665A'}
+اختصاصات الفرد ٢ | {}
+Auto layout | {'width': '860px', 'height': '32px', 'gap': '10px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+Auto layout | {'width': '74px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+أخرى | {'width': '66px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '82px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+نجارة | {'width': '74px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '94px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+كهرباء | {'width': '86px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '86px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+بلاط | {'width': '78px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+Auto layout | {'width': '100px', 'height': '32px', 'padding': '0px', 'background': '#F0F6F4', 'border': '1px solid #B9D6CE', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+✓  سباكة | {'width': '92px', 'height': '28px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+Auto layout | {'width': '92px', 'height': '32px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '8px', 'display': 'flex', 'flex-direction': 'row'}
+دهان | {'width': '84px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+identical to box height, or 171% | {'color': '#203B35'}
+يمكن اختيار أكثر من اختصاص لكل فرد. | {'width': '892px', 'height': '28px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 175% | {'color': '#6B7975'}
+بيانات المستخدم | {}
+Auto layout | {'width': '552px', 'height': '666px', 'gap': '16px', 'padding': '24px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '18px', 'display': 'flex', 'flex-direction': 'column'}
+بياناتك الأساسية | {'width': '504px', 'height': '36px', 'font-size': '24px', 'font-weight': '700'}
+identical to box height, or 150% | {'color': '#203B35'}
+نوع الحساب | {}
+Auto layout | {'width': '504px', 'height': '74px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+نوع الحساب | {'width': '504px', 'height': '30px', 'font-size': '18px', 'font-weight': '700'}
+identical to box height, or 167% | {'color': '#203B35'}
+اختيار نوع الحساب | {}
+Auto layout | {'width': '504px', 'height': '44px', 'gap': '8px', 'padding': '4px', 'background': '#F0F6F4', 'border-radius': '12px', 'display': 'flex', 'flex-direction': 'row'}
+صاحب ورشة | {}
+Auto layout | {'width': '244px', 'height': '36px', 'padding': '0px', 'background': '#17665A', 'border-radius': '10px', 'display': 'flex', 'flex-direction': 'row'}
+صاحب ورشة | {'width': '224px', 'height': '31px', 'font-size': '19px', 'font-weight': '700'}
+identical to box height, or 163% | {'color': '#FFFFFF'}
+مستخدم | {}
+Auto layout | {'width': '244px', 'height': '36px', 'padding': '0px', 'border-radius': '10px', 'display': 'flex', 'flex-direction': 'row'}
+مستخدم | {'width': '224px', 'height': '31px', 'font-size': '19px', 'font-weight': '700'}
+identical to box height, or 163% | {'color': '#17665A'}
+Auto layout | {'width': '504px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 167% | {'color': '#203B35'}
+Auto layout | {'width': '504px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+أدخل اسمك الكامل | {'width': '480px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+Auto layout | {'width': '504px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 167% | {'color': '#203B35'}
+Auto layout | {'width': '504px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+09XX XXX XXX | {'width': '480px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+المدينة والمنطقة | {}
+Auto layout | {'width': '504px', 'height': '82px', 'gap': '16px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+المنطقة | {}
+Auto layout | {'width': '244px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+المنطقة | {'width': '244px', 'height': '30px', 'font-size': '18px', 'font-weight': '700'}
+identical to box height, or 167% | {'color': '#203B35'}
+حقل المنطقة | {}
+Auto layout | {'width': '244px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+أدخل المنطقة | {'width': '220px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+Auto layout | {'width': '244px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+identical to box height, or 167% | {'color': '#203B35'}
+Auto layout | {'width': '244px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+⌄ | {'width': '20px', 'height': '32px', 'font-size': '20px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#6B7975'}
+اختر المدينة | {'width': '200px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+العنوان التفصيلي | {}
+Auto layout | {'width': '504px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+العنوان التفصيلي | {'width': '504px', 'height': '30px', 'font-size': '18px', 'font-weight': '700'}
+identical to box height, or 167% | {'color': '#203B35'}
+حقل العنوان التفصيلي | {}
+Auto layout | {'width': '504px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+الشارع، الحي، أقرب نقطة دالة | {'width': '480px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+العنوان التفصيلي | {}
+Auto layout | {'width': '504px', 'height': '82px', 'gap': '6px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'column'}
+العنوان التفصيلي | {'width': '504px', 'height': '30px', 'font-size': '18px', 'font-weight': '700'}
+identical to box height, or 167% | {'color': '#203B35'}
+حقل العنوان التفصيلي | {}
+Auto layout | {'width': '504px', 'height': '46px', 'padding': '12px', 'background': '#FAFCFB', 'border': '1px solid #DEE8E4', 'border-radius': '9px', 'display': 'flex', 'flex-direction': 'row'}
+الشارع، الحي، أقرب نقطة دالة | {'width': '480px', 'height': '30px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#6B7975'}
+حفظ المعلومات | {}
+Auto layout | {'width': '1520px', 'height': '64px', 'left': '100px', 'top': '958px', 'gap': '16px', 'padding': '0px', 'display': 'flex', 'flex-direction': 'row'}
+حفظ المعلومات | {}
+Auto layout | {'width': '170px', 'height': '52px', 'padding': '0px', 'background': '#17665A', 'border-radius': '27px', 'display': 'flex', 'flex-direction': 'row'}
+حفظ المعلومات | {'width': '284px', 'height': '31px', 'font-size': '19px', 'font-weight': '700'}
+identical to box height, or 163% | {'color': '#FFFFFF'}
+إلغاء | {}
+Auto layout | {'width': '144px', 'height': '52px', 'padding': '0px', 'background': '#FFFFFF', 'border': '1px solid #DEE8E4', 'border-radius': '27px', 'display': 'flex', 'flex-direction': 'row'}
+إلغاء | {'width': '124px', 'height': '31px', 'font-size': '19px', 'font-weight': '700'}
+identical to box height, or 163% | {'color': '#17665A'}
+تُستخدم معلومات التواصل لتنسيق طلبات الخدمات فقط. | {'width': '1159px', 'height': '29px', 'font-size': '17px', 'font-weight': '500'}
+identical to box height, or 171% | {'color': '#6B7975'}

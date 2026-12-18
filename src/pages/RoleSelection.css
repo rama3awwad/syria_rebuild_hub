@@ -1,0 +1,282 @@
+/* Figma frame: 1720 x 960 — keep original composition & proportions */
+
+.role-selection {
+  min-height: 100dvh;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  overflow-x: hidden;
+  padding-block: 16px 24px;
+  box-sizing: border-box;
+}
+
+.role-selection__demo-entry {
+  width: min(100vw, 1720px, calc(100dvh * 1720 / 960));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 12px;
+  padding-inline: 16px;
+  box-sizing: border-box;
+}
+
+.role-selection__demo-btn {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 16px;
+  border: 1px dashed #83ac9c;
+  background: rgba(255, 255, 255, 0.92);
+  color: #17665a;
+  font-family: var(--font-family);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(20, 51, 41, 0.08);
+}
+
+.role-selection__demo-btn--reset {
+  border-color: #c4a574;
+  color: #6b4f2a;
+}
+
+.role-selection__demo-btn:hover {
+  border-style: solid;
+  border-color: var(--color-primary);
+}
+
+.role-selection__demo-btn--reset:hover {
+  border-color: #a67c3d;
+  color: #5a401f;
+}
+
+.role-selection__demo-btn:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.role-selection__reset-flash {
+  margin: 0;
+  padding-inline: 16px;
+  text-align: center;
+  font-family: var(--font-family);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #17665a;
+}
+
+.role-selection__scaler {
+  /* Fit viewport while preserving Figma 1720×960 proportions */
+  width: min(100vw, 1720px, calc(100dvh * 1720 / 960));
+}
+
+.role-selection__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1720 / 960;
+  background: var(--color-surface);
+  overflow: hidden;
+  /* Scale typography with the frame width (Figma 16px base) */
+  font-size: calc(min(100vw, 1720px, calc(100dvh * 1720 / 960)) / 1720 * 16);
+}
+
+.role-selection__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Title: left 576, top 272, width 640 — Cairo 700 / 32 / #173F36 */
+.role-selection__title {
+  position: absolute;
+  left: calc(576 / 1720 * 100%);
+  top: calc(272 / 960 * 100%);
+  width: calc(640 / 1720 * 100%);
+  margin: 0;
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: calc(32 / 16 * 1em);
+  line-height: calc(56 / 32);
+  color: var(--color-text);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.role-selection__actions {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Buttons: 560 x 80, left 603 — border #83AC9C, radius 16, text #214D40 22 */
+.role-selection__btn {
+  pointer-events: auto;
+  position: absolute;
+  left: calc(603 / 1720 * 100%);
+  width: calc(560 / 1720 * 100%);
+  height: calc(80 / 960 * 100%);
+  margin: 0;
+  padding: 0 1rem;
+  box-sizing: border-box;
+  border: 1px solid var(--color-border);
+  border-radius: calc(16 / 16 * 1em);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-text-muted);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: calc(22 / 16 * 1em);
+  line-height: 1.4;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.role-selection__btn--primary-path {
+  top: calc(376 / 960 * 100%);
+}
+
+.role-selection__btn--provider-path {
+  top: calc(497 / 960 * 100%);
+}
+
+.role-selection__btn:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 6px 16px rgba(20, 51, 41, 0.08);
+}
+
+.role-selection__btn:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.role-selection__btn:active {
+  background: var(--color-primary-soft);
+}
+
+/* Ground bar: top 927, height 33, #83AC9C */
+.role-selection__ground {
+  position: absolute;
+  left: 0;
+  top: calc(927 / 960 * 100%);
+  width: 100%;
+  height: calc(33 / 960 * 100%);
+  background: var(--color-ground);
+}
+
+/*
+ * Tablet only (721–1024):
+ * Keep Figma positions/composition, but floor typography & tap targets
+ * so pure proportional scale does not become unreadable.
+ */
+@media (min-width: 721px) and (max-width: 1024px) {
+  .role-selection__title {
+    /* Readable floor; size capped so 1–2 lines stay manageable */
+    font-size: clamp(1.1rem, 0.9rem + 0.55vw, 1.375rem);
+    line-height: 1.3;
+  }
+
+  .role-selection__btn {
+    height: auto;
+    min-height: 44px;
+    font-size: clamp(0.95rem, 0.88rem + 0.3vw, 1.125rem);
+    border-radius: var(--radius-lg);
+    padding-block: 0.4rem;
+  }
+
+  /*
+   * Prefer Figma tops; if floors need more room, nudge downward only.
+   * 3.2em ≈ title block after wrap; 60px ≈ button block if text wraps.
+   */
+  .role-selection__btn--primary-path {
+    top: max(calc(376 / 960 * 100%), calc((272 / 960 * 100%) + 3.2em + 14px));
+  }
+
+  .role-selection__btn--provider-path {
+    top: max(
+      calc(497 / 960 * 100%),
+      calc((376 / 960 * 100%) + 60px + 12px),
+      calc((272 / 960 * 100%) + 3.2em + 14px + 60px + 12px)
+    );
+  }
+
+  .role-selection__ground {
+    height: max(28px, calc(33 / 960 * 100%));
+  }
+}
+
+/* Mobile: keep same composition language, only raise touch comfort */
+@media (max-width: 720px) {
+  .role-selection {
+    align-items: stretch;
+  }
+
+  .role-selection__scaler {
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    align-items: stretch;
+  }
+
+  .role-selection__frame {
+    aspect-ratio: auto;
+    min-height: 100dvh;
+    font-size: 16px;
+  }
+
+  .role-selection__art {
+    object-fit: cover;
+    object-position: 72% center;
+    opacity: 0.95;
+  }
+
+  .role-selection__title {
+    left: 50%;
+    top: 28%;
+    width: min(92vw, 640px);
+    transform: translateX(-50%);
+    font-size: clamp(1.25rem, 5.5vw, 2rem);
+    line-height: 1.6;
+  }
+
+  .role-selection__btn {
+    left: 50%;
+    width: min(92vw, 560px);
+    height: auto;
+    min-height: 64px;
+    transform: translateX(-50%);
+    font-size: clamp(1rem, 4.2vw, 1.375rem);
+    border-radius: var(--radius-lg);
+  }
+
+  .role-selection__btn--primary-path {
+    top: 42%;
+  }
+
+  .role-selection__btn--provider-path {
+    top: 54%;
+  }
+
+  .role-selection__ground {
+    top: auto;
+    bottom: 0;
+    height: 33px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-selection__btn {
+    transition: none;
+  }
+}

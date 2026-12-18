@@ -1,0 +1,694 @@
+/* Figma frame: 1720 × 1016 — Phase A visual composition
+   Layout uses Figma's absolute LEFT coordinates (not mirrored).
+   Cards set direction:ltr for positioning; text keeps RTL alignment. */
+
+.services-page {
+  --svc-title: #17665a;
+  --svc-ink: #203f38;
+  --svc-muted: #617a72;
+  --svc-tag-bg: rgba(234, 243, 238, 0.8);
+  --svc-verified-bg: #e2efe8;
+  --svc-divider: #d9e8e1;
+  --svc-card-border: #17665a;
+  --svc-provider-border: #c9dfd5;
+  --svc-order-bg: rgba(23, 102, 90, 0.13);
+  --svc-order-border: rgba(23, 102, 90, 0.24);
+
+  min-height: 100dvh;
+  background: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+.services-page__scaler {
+  width: min(100vw, 1720px, calc(100dvh * 1720 / 1016));
+}
+
+.services-page__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1720 / 1016;
+  background: var(--color-surface);
+  overflow: hidden;
+  font-size: calc(min(100vw, 1720px, calc(100dvh * 1720 / 1016)) / 1720 * 16);
+}
+
+.services-page__frame .app-navbar {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: calc(87 / 16 * 1em);
+}
+
+/* Back — Figma angle-left @ 1623,119 with scaleX(-1) already in export */
+.services-page__back {
+  position: absolute;
+  z-index: 3;
+  left: calc(1623 / 1720 * 100%);
+  top: calc(119 / 1016 * 100%);
+  width: calc(29 / 1720 * 100%);
+  height: calc(24 / 1016 * 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--svc-title);
+}
+
+.services-page__back-icon {
+  width: 100%;
+  height: 100%;
+}
+
+.services-page__back:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.services-page__packages-title {
+  position: absolute;
+  z-index: 1;
+  left: calc(948 / 1720 * 100%);
+  top: calc(164 / 1016 * 100%);
+  width: calc(700 / 1720 * 100%);
+  margin: 0;
+  font-weight: 700;
+  font-size: calc(32 / 16 * 1em);
+  line-height: calc(44 / 32);
+  color: var(--svc-title);
+  text-align: right;
+  direction: rtl;
+}
+
+.services-page__providers-title {
+  position: absolute;
+  z-index: 1;
+  left: calc(948 / 1720 * 100%);
+  top: calc(602 / 1016 * 100%);
+  width: calc(700 / 1720 * 100%);
+  margin: 0;
+  font-weight: 700;
+  font-size: calc(30 / 16 * 1em);
+  line-height: calc(44 / 30);
+  color: var(--svc-ink);
+  text-align: right;
+  direction: rtl;
+}
+
+/* —— Package cards: 776×320 —— */
+.services-page__package {
+  position: absolute;
+  z-index: 2;
+  top: calc(232 / 1016 * 100%);
+  width: calc(776 / 1720 * 100%);
+  height: calc(320 / 1016 * 100%);
+  box-sizing: border-box;
+  border: 1px solid var(--svc-card-border);
+  border-radius: calc(24 / 16 * 1em);
+  background: #fff;
+  direction: ltr;
+}
+
+.services-page__package--full {
+  left: calc(872 / 1720 * 100%);
+}
+
+.services-page__package--partial {
+  left: calc(72 / 1720 * 100%);
+}
+
+/* Title + workshop — Figma right: 3.61% */
+.services-page__package-head {
+  position: absolute;
+  left: calc(228 / 776 * 100%);
+  right: calc(28 / 776 * 100%);
+  top: calc(22 / 320 * 100%);
+  text-align: right;
+  direction: rtl;
+}
+
+.services-page__package-name {
+  margin: 0;
+  font-weight: 700;
+  font-size: calc(27 / 16 * 1em);
+  line-height: calc(42 / 27);
+  color: var(--svc-ink);
+}
+
+.services-page__package-workshop {
+  margin: calc(2 / 16 * 1em) 0 0;
+  font-weight: 500;
+  font-size: calc(17 / 16 * 1em);
+  line-height: calc(28 / 17);
+  color: var(--svc-muted);
+}
+
+/* Verified badge — Figma left ~3.61% / top ~8.75%; [نص][أيقونة] */
+.services-page__verified {
+  position: absolute;
+  left: calc(28 / 776 * 100%);
+  top: calc(28 / 320 * 100%);
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 / 16 * 1em);
+  min-width: calc(78 / 16 * 1em);
+  height: calc(30 / 16 * 1em);
+  padding: 0 calc(10 / 16 * 1em);
+  background: var(--svc-verified-bg);
+  border-radius: calc(12 / 16 * 1em);
+  font-weight: 700;
+  font-size: calc(14 / 16 * 1em);
+  line-height: 1;
+  color: var(--svc-title);
+  direction: ltr;
+}
+
+.services-page__verified-icon,
+.services-page__capacity-icon,
+.services-page__tag-icon {
+  flex-shrink: 0;
+  color: var(--svc-title);
+  display: block;
+}
+
+/* Capacity — Figma left ~4.9% / top ~21%; [نص][أيقونة] */
+.services-page__capacity {
+  position: absolute;
+  left: calc(38 / 776 * 100%);
+  top: calc(68 / 320 * 100%);
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: calc(6 / 16 * 1em);
+  font-weight: 500;
+  font-size: calc(14 / 16 * 1em);
+  line-height: calc(24 / 14);
+  color: var(--svc-muted);
+  direction: ltr;
+}
+
+/* Tags — Figma chips LTR flex, justify-end, label then icon */
+.services-page__package-tags {
+  position: absolute;
+  left: calc(32 / 776 * 100%);
+  top: calc(116 / 320 * 100%);
+  width: calc(712 / 776 * 100%);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, calc(216 / 712 * 100%));
+  column-gap: calc(32 / 712 * 100%);
+  row-gap: calc(12 / 16 * 1em);
+  direction: ltr;
+}
+
+.services-page__tag {
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(10 / 16 * 1em);
+  box-sizing: border-box;
+  width: 100%;
+  height: calc(42 / 16 * 1em);
+  padding: calc(6 / 16 * 1em) calc(16 / 16 * 1em);
+  background: var(--svc-tag-bg);
+  border-radius: calc(12 / 16 * 1em);
+  font-weight: 500;
+  font-size: calc(16 / 16 * 1em);
+  line-height: calc(26 / 16);
+  color: var(--svc-title);
+  direction: ltr;
+}
+
+.services-page__tag span {
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.services-page__package-divider {
+  position: absolute;
+  left: calc(24 / 776 * 100%);
+  top: calc(232 / 320 * 100%);
+  width: calc(728 / 776 * 100%);
+  height: 1px;
+  background: var(--svc-divider);
+}
+
+/* Price LEFT — Figma left 3.61% */
+.services-page__price-block {
+  position: absolute;
+  left: calc(28 / 776 * 100%);
+  top: calc(244 / 320 * 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(2 / 16 * 1em);
+  direction: ltr;
+}
+
+.services-page__cost-label {
+  font-weight: 500;
+  font-size: calc(14 / 16 * 1em);
+  line-height: calc(22 / 14);
+  color: var(--svc-muted);
+}
+
+.services-page__price {
+  font-weight: 700;
+  font-size: calc(26 / 16 * 1em);
+  line-height: calc(32 / 26);
+  color: var(--svc-ink);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Order button RIGHT — Figma left 68.04% / right 3.61% */
+.services-page__order {
+  position: absolute;
+  left: calc(528 / 776 * 100%);
+  right: calc(28 / 776 * 100%);
+  top: calc(248 / 320 * 100%);
+  bottom: calc(24 / 320 * 100%);
+  box-sizing: border-box;
+  border: 1px solid var(--svc-order-border);
+  border-radius: calc(16 / 16 * 1em);
+  background: var(--svc-order-bg);
+  box-shadow:
+    0 3px 10px rgba(23, 102, 90, 0.08),
+    inset 0 1px 1px rgba(255, 255, 255, 0.8);
+  font-weight: 700;
+  font-size: calc(19 / 16 * 1em);
+  line-height: 1;
+  color: var(--svc-title);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.services-page__order:hover {
+  background: rgba(23, 102, 90, 0.2);
+}
+
+.services-page__order:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.services-page__order.is-ordered,
+.services-page__package.is-ordered .services-page__order {
+  background: #17665a;
+  border-color: #17665a;
+  color: #fff;
+  box-shadow: none;
+}
+
+.services-page__package.is-ordered {
+  background: #f7fbf9;
+}
+
+/* —— Provider cards: 296×270 @ y 676 —— */
+.services-page__provider {
+  --provider-left: 72;
+  --provider-title-lines: 2;
+  --provider-title-lh: 1.35;
+  --provider-title-size: calc(17 / 16 * 1em);
+  position: absolute;
+  z-index: 2;
+  left: calc(var(--provider-left) / 1720 * 100%);
+  top: calc(676 / 1016 * 100%);
+  width: calc(296 / 1720 * 100%);
+  height: calc(270 / 1016 * 100%);
+  box-sizing: border-box;
+  border: 1px solid var(--svc-provider-border);
+  border-radius: calc(24 / 16 * 1em);
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: 0 8px 24px rgba(23, 102, 90, 0.07);
+  direction: rtl;
+  display: grid;
+  grid-template-rows:
+    auto
+    auto
+    auto
+    auto
+    minmax(0, 1fr)
+    auto;
+  align-content: stretch;
+  padding: calc(16 / 16 * 1em) calc(18 / 16 * 1em) calc(14 / 16 * 1em);
+  gap: calc(8 / 16 * 1em);
+}
+
+.services-page__provider-header {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: calc(8 / 16 * 1em);
+  min-width: 0;
+}
+
+/* Fixed title-row height so every card keeps the same rhythm */
+.services-page__provider-title-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: calc(8 / 16 * 1em);
+  min-width: 0;
+  min-height: calc(
+    var(--provider-title-size) * var(--provider-title-lh) *
+      var(--provider-title-lines)
+  );
+}
+
+.services-page__provider-name {
+  margin: 0;
+  min-width: 0;
+  flex: 1 1 auto;
+  font-weight: 700;
+  font-size: var(--provider-title-size);
+  line-height: var(--provider-title-lh);
+  color: var(--svc-ink);
+  text-align: right;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.services-page__provider-verified {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 / 16 * 1em);
+  min-width: calc(72 / 16 * 1em);
+  height: calc(26 / 16 * 1em);
+  padding: 0 calc(8 / 16 * 1em);
+  background: var(--svc-verified-bg);
+  border-radius: calc(10 / 16 * 1em);
+  font-weight: 700;
+  font-size: calc(12 / 16 * 1em);
+  line-height: 1;
+  color: var(--svc-title);
+  direction: ltr;
+}
+
+.services-page__provider-capacity {
+  min-height: calc(20 / 16 * 1em);
+  font-weight: 500;
+  font-size: calc(14 / 16 * 1em);
+  line-height: 1.4;
+  color: var(--svc-muted);
+  text-align: right;
+}
+
+.services-page__provider-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--svc-divider);
+}
+
+/* Provider tags: بلاط، سباكة، دهان */
+.services-page__provider-tags {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap: calc(8 / 16 * 1em);
+  min-height: calc(38 / 16 * 1em);
+  direction: ltr;
+}
+
+.services-page__provider-tag {
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(4 / 16 * 1em);
+  box-sizing: border-box;
+  min-width: calc(72 / 16 * 1em);
+  height: calc(38 / 16 * 1em);
+  padding: 0 calc(8 / 16 * 1em);
+  background: var(--svc-tag-bg);
+  border-radius: calc(12 / 16 * 1em);
+  font-weight: 500;
+  font-size: calc(13 / 16 * 1em);
+  line-height: 1.2;
+  color: var(--svc-title);
+  direction: ltr;
+}
+
+.services-page__provider-tag span {
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.services-page__provider-tag .services-page__tag-icon {
+  width: calc(12 / 16 * 1em);
+  height: calc(12 / 16 * 1em);
+}
+
+.services-page__details {
+  width: 100%;
+  min-height: calc(44 / 16 * 1em);
+  box-sizing: border-box;
+  border: 1px solid rgba(189, 218, 205, 0.8);
+  border-radius: calc(16 / 16 * 1em);
+  background: rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 3px 10px rgba(23, 102, 90, 0.08),
+    inset 0 1px 1px rgba(255, 255, 255, 0.8);
+  font-weight: 700;
+  font-size: calc(17 / 16 * 1em);
+  line-height: 1;
+  color: var(--svc-title);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.services-page__details:hover {
+  background: rgba(234, 243, 238, 0.95);
+}
+
+.services-page__details:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.services-page__provider.is-viewed {
+  border-color: #17665a;
+  background: #f7fbf9;
+}
+
+.services-page__details.is-viewed {
+  border-color: rgba(23, 102, 90, 0.45);
+  background: rgba(23, 102, 90, 0.1);
+}
+
+/* Temporary demo notice — no Figma detail screen yet */
+.services-page__notice {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(35, 62, 53, 0.42);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  direction: rtl;
+}
+
+.services-page__notice-card {
+  width: min(100%, calc(480 / 16 * 1em));
+  padding: calc(24 / 16 * 1em);
+  border: 1px solid #c9dfd5;
+  border-radius: calc(24 / 16 * 1em);
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(23, 102, 90, 0.12);
+  text-align: right;
+}
+
+.services-page__notice-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: calc(22 / 16 * 1em);
+  line-height: 1.4;
+  color: var(--svc-ink);
+}
+
+.services-page__notice-body {
+  margin: calc(10 / 16 * 1em) 0 0;
+  font-weight: 500;
+  font-size: calc(16 / 16 * 1em);
+  line-height: 1.7;
+  color: var(--svc-muted);
+}
+
+.services-page__notice-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: calc(18 / 16 * 1em);
+  min-width: calc(120 / 16 * 1em);
+  height: calc(44 / 16 * 1em);
+  padding: 0 calc(20 / 16 * 1em);
+  border: 1px solid var(--svc-order-border);
+  border-radius: calc(16 / 16 * 1em);
+  background: var(--svc-order-bg);
+  font-weight: 700;
+  font-size: calc(17 / 16 * 1em);
+  color: var(--svc-title);
+  cursor: pointer;
+}
+
+.services-page__notice-close:hover {
+  background: rgba(23, 102, 90, 0.2);
+}
+
+.services-page__notice-close:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.services-page__notice--error .services-page__notice-title {
+  color: #a14738;
+}
+
+@media (max-width: 720px) {
+  .services-page {
+    align-items: flex-start;
+    padding-block: 0 1.5rem;
+  }
+
+  .services-page__scaler {
+    width: 100%;
+  }
+
+  .services-page__frame {
+    aspect-ratio: auto;
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+    font-size: 16px;
+    padding: 0 1rem 2rem;
+  }
+
+  .services-page__frame .app-navbar {
+    position: relative;
+    height: auto;
+  }
+
+  .services-page__back {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 1.8rem;
+    height: 1.5rem;
+    margin: 0.75rem 0 0 auto;
+  }
+
+  .services-page__packages-title,
+  .services-page__providers-title,
+  .services-page__package,
+  .services-page__provider {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: auto;
+  }
+
+  .services-page__packages-title {
+    margin: 1rem 0 0.75rem;
+    font-size: 1.35rem;
+  }
+
+  .services-page__providers-title {
+    margin: 1.5rem 0 0.75rem;
+    font-size: 1.2rem;
+  }
+
+  .services-page__package {
+    margin-bottom: 0.85rem;
+    padding: 1rem 1rem 1.1rem;
+    min-height: 18rem;
+  }
+
+  .services-page__package-head,
+  .services-page__verified,
+  .services-page__capacity,
+  .services-page__package-tags,
+  .services-page__package-divider,
+  .services-page__price-block,
+  .services-page__order {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: auto;
+    inset: auto;
+  }
+
+  .services-page__verified,
+  .services-page__capacity {
+    display: inline-flex;
+    margin-top: 0.55rem;
+    margin-inline-end: 0.65rem;
+  }
+
+  .services-page__package-tags {
+    margin-top: 0.85rem;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 0.5rem;
+  }
+
+  .services-page__package-divider {
+    width: 100%;
+    margin: 0.9rem 0;
+  }
+
+  .services-page__price-block {
+    display: inline-flex;
+    margin-inline-end: 1rem;
+  }
+
+  .services-page__order {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 7.5rem;
+    height: 2.75rem;
+    margin-top: 0.5rem;
+  }
+
+  .services-page__provider {
+    margin-bottom: 0.75rem;
+    padding: 1rem;
+    min-height: 14rem;
+    height: auto;
+  }
+
+  .services-page__details {
+    min-height: 2.75rem;
+  }
+
+  .services-page__notice {
+    position: fixed;
+    inset: 0;
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,259 @@
+/*
+ * Figma navbar: 1720 × 87
+ * Desktop: absolute % positions (same pattern as RoleSelection).
+ * Heights use % of navbar — never em tied to the element's own font-size.
+ */
+
+.app-navbar {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  /* Figma 87px — scale with page frame font-size (width-based), not frame height */
+  height: calc(87 / 16 * 1em);
+  background: var(--color-surface);
+  border-bottom: 1px solid #e5ede9;
+  font-size: inherit;
+}
+
+.app-navbar__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Brand mark: Figma combined SVG 117×45 (wordmark + badge) @ left ~1531 */
+.app-navbar__brand {
+  position: absolute;
+  left: calc(1531 / 1720 * 100%);
+  top: calc(21 / 87 * 100%);
+  width: calc(117 / 1720 * 100%);
+  height: calc(45 / 87 * 100%);
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-primary);
+}
+
+.app-navbar__logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.app-navbar__nav {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.app-navbar__link {
+  pointer-events: auto;
+  position: absolute;
+  top: calc(28 / 87 * 100%);
+  height: calc(40 / 87 * 100%);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: calc(23 / 16 * 1em);
+  line-height: 1.2;
+  color: #627570;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+/* Active pill: Figma 197×55 @ left 1055 / top 20 */
+.app-navbar__link.is-active {
+  top: calc(20 / 87 * 100%);
+  height: calc(55 / 87 * 100%);
+  border-radius: calc(28 / 16 * 1em);
+  background: #f0f7f4;
+  color: var(--color-primary);
+}
+
+.app-navbar__link--home {
+  left: calc(1321 / 1720 * 100%);
+  width: calc(74 / 1720 * 100%);
+}
+
+.app-navbar__link--personal {
+  left: calc(1055 / 1720 * 100%);
+  width: calc(197 / 1720 * 100%);
+}
+
+.app-navbar__link--personal:not(.is-active) {
+  left: calc(1081 / 1720 * 100%);
+  width: calc(147 / 1720 * 100%);
+}
+
+.app-navbar__link--property {
+  left: calc(822 / 1720 * 100%);
+  width: calc(197 / 1720 * 100%);
+}
+
+.app-navbar__link--property:not(.is-active) {
+  left: calc(846 / 1720 * 100%);
+  width: calc(151 / 1720 * 100%);
+}
+
+.app-navbar__link--services {
+  left: calc(610 / 1720 * 100%);
+  width: calc(183 / 1720 * 100%);
+  font-size: calc(25 / 16 * 1em);
+}
+
+.app-navbar__link--services:not(.is-active) {
+  left: calc(658 / 1720 * 100%);
+  width: calc(87 / 1720 * 100%);
+}
+
+.app-navbar__link--gis {
+  left: calc(516 / 1720 * 100%);
+  width: calc(84 / 1720 * 100%);
+}
+
+/* Provider nav: الرئيسية | ملفي الشخصي | طلباتي | لوحة GIS */
+.app-navbar--provider .app-navbar__link--home.is-active {
+  /* Frame 13 — active pill 137×55 @ left 1289 */
+  left: calc(1289 / 1720 * 100%);
+  width: calc(137 / 1720 * 100%);
+  top: calc(23 / 87 * 100%);
+}
+
+.app-navbar--provider .app-navbar__link--personal {
+  left: calc(1055 / 1720 * 100%);
+  width: calc(197 / 1720 * 100%);
+}
+
+.app-navbar--provider .app-navbar__link--personal:not(.is-active) {
+  left: calc(1081 / 1720 * 100%);
+  width: calc(147 / 1720 * 100%);
+}
+
+/* Frame 10 — طلباتي active pill 137×55 @ left 803; inactive text @ 836/843 */
+.app-navbar--provider .app-navbar__link--orders {
+  left: calc(803 / 1720 * 100%);
+  width: calc(137 / 1720 * 100%);
+  font-size: calc(25 / 16 * 1em);
+}
+
+.app-navbar--provider .app-navbar__link--orders:not(.is-active) {
+  left: calc(843 / 1720 * 100%);
+  width: calc(71 / 1720 * 100%);
+  top: calc(30 / 87 * 100%);
+  height: calc(40 / 87 * 100%);
+  font-size: calc(25 / 16 * 1em);
+}
+
+.app-navbar--provider .app-navbar__link--orders.is-active {
+  top: calc(20 / 87 * 100%);
+  height: calc(55 / 87 * 100%);
+}
+
+.app-navbar--provider .app-navbar__link--gis {
+  left: calc(639 / 1720 * 100%);
+  width: calc(84 / 1720 * 100%);
+}
+
+.app-navbar--provider .app-navbar__link--gis:not(.is-active) {
+  left: calc(639 / 1720 * 100%);
+  width: calc(84 / 1720 * 100%);
+  top: calc(31 / 87 * 100%);
+}
+
+.app-navbar__link[aria-disabled="true"] {
+  cursor: default;
+}
+
+.app-navbar__link:not([aria-disabled="true"]):hover {
+  color: var(--color-primary);
+}
+
+.app-navbar__link:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (min-width: 721px) and (max-width: 1024px) {
+  .app-navbar__link {
+    font-size: clamp(0.8rem, 0.7rem + 0.35vw, 1.1rem);
+  }
+
+  .app-navbar__link--services {
+    font-size: clamp(0.85rem, 0.75rem + 0.35vw, 1.15rem);
+  }
+}
+
+@media (max-width: 720px) {
+  .app-navbar {
+    height: auto;
+    font-size: 16px;
+  }
+
+  .app-navbar__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75rem 1rem 0.85rem;
+    gap: 0.65rem;
+    height: auto;
+  }
+
+  .app-navbar__brand,
+  .app-navbar__nav,
+  .app-navbar__link {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    inset: auto;
+  }
+
+  .app-navbar__brand {
+    display: inline-flex;
+  }
+
+  .app-navbar__logo {
+    width: 98px;
+    height: 38px;
+  }
+
+  .app-navbar__nav {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    overflow-x: auto;
+    pointer-events: auto;
+    padding-bottom: 0.15rem;
+    scrollbar-width: thin;
+  }
+
+  .app-navbar__link {
+    pointer-events: auto;
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding-inline: 0.75rem;
+    font-size: 0.95rem;
+    border-radius: 28px;
+  }
+
+  .app-navbar__link.is-active {
+    height: auto;
+    min-height: 40px;
+  }
+
+  .app-navbar__link--services {
+    font-size: 0.95rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-navbar__link {
+    transition: none;
+  }
+}

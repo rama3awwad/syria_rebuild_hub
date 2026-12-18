@@ -1,0 +1,415 @@
+/* Figma frame: 1720 × 871 — visual composition only */
+
+.personal-info {
+  --pi-title: #213f3a;
+  --pi-muted: #627570;
+  --pi-input-border: #ccdcd6;
+  --pi-nav-border: #e5ede9;
+  --pi-active-pill: #f0f7f4;
+
+  min-height: 100dvh;
+  background: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+.personal-info__scaler {
+  width: min(100vw, 1720px, calc(100dvh * 1720 / 871));
+}
+
+.personal-info__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1720 / 871;
+  background: var(--color-surface);
+  overflow: hidden;
+  font-size: calc(min(100vw, 1720px, calc(100dvh * 1720 / 871)) / 1720 * 16);
+}
+
+.personal-info__frame .app-navbar {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: calc(87 / 16 * 1em);
+}
+
+.personal-info__art {
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: calc(99 / 871 * 100%);
+  width: calc(747 / 1720 * 100%);
+  height: calc(772 / 871 * 100%);
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+.personal-info__title,
+.personal-info__subtitle,
+.personal-info__help,
+.personal-info__hint {
+  z-index: 1;
+}
+
+.personal-info__title {
+  position: absolute;
+  left: calc(981 / 1720 * 100%);
+  top: calc(132 / 871 * 100%);
+  width: calc(640 / 1720 * 100%);
+  margin: 0;
+  font-weight: 700;
+  font-size: calc(34 / 16 * 1em);
+  line-height: calc(56 / 34);
+  color: var(--pi-title);
+  text-align: right;
+}
+
+.personal-info__subtitle {
+  position: absolute;
+  left: calc(721 / 1720 * 100%);
+  top: calc(194 / 871 * 100%);
+  width: calc(900 / 1720 * 100%);
+  margin: 0;
+  font-weight: 500;
+  font-size: calc(23 / 16 * 1em);
+  line-height: calc(38 / 23);
+  color: var(--pi-muted);
+  text-align: right;
+}
+
+.personal-info__form {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+}
+
+.personal-info__field {
+  pointer-events: auto;
+  position: absolute;
+  width: calc(424 / 1720 * 100%);
+  /* Figma field group: 424×116 (label 36 + gap 10 + input 66) */
+  height: calc(116 / 871 * 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: calc(10 / 116 * 100%);
+}
+
+.personal-info__field--right {
+  left: calc(1197 / 1720 * 100%);
+}
+
+.personal-info__field--middle {
+  left: calc(699 / 1720 * 100%);
+}
+
+.personal-info__field--left {
+  left: calc(201 / 1720 * 100%);
+}
+
+.personal-info__field--row-1 {
+  top: calc(278 / 871 * 100%);
+}
+
+.personal-info__field--row-2 {
+  top: calc(424 / 871 * 100%);
+}
+
+.personal-info__field--row-3 {
+  top: calc(570 / 871 * 100%);
+}
+
+.personal-info__label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  flex: 0 0 calc(36 / 116 * 100%);
+  font-weight: 600;
+  font-size: calc(22 / 16 * 1em);
+  line-height: 1.2;
+  color: var(--pi-title);
+  text-align: right;
+}
+
+.personal-info__control {
+  box-sizing: border-box;
+  width: 100%;
+  /* % of field group height (116), not em of own font-size */
+  flex: 0 0 calc(66 / 116 * 100%);
+  height: calc(66 / 116 * 100%);
+  min-height: 0;
+  padding: 0 calc(20 / 16 * 1em);
+  border: 1.25px solid var(--pi-input-border);
+  border-radius: calc(12 / 16 * 1em);
+  background: var(--color-surface);
+  color: var(--pi-title);
+  font-weight: 400;
+  font-size: calc(21 / 16 * 1em);
+  line-height: 1.2;
+  text-align: right;
+}
+
+.personal-info__select-wrap {
+  position: relative;
+  width: 100%;
+  flex: 0 0 calc(66 / 116 * 100%);
+  height: calc(66 / 116 * 100%);
+}
+
+.personal-info__select-wrap .personal-info__control {
+  flex: none;
+  height: 100%;
+}
+
+.personal-info__control::placeholder {
+  color: var(--pi-muted);
+  opacity: 1;
+}
+
+.personal-info__control:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(23, 102, 90, 0.12);
+}
+
+/* Native invalid cue only — no invented error boxes (not in Figma) */
+.personal-info__control:user-invalid {
+  border-color: #c45c5c;
+}
+
+.personal-info__control:user-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(196, 92, 92, 0.15);
+}
+
+.personal-info__control--select {
+  appearance: none;
+  padding-inline-end: calc(44 / 16 * 1em);
+  cursor: pointer;
+  color: var(--pi-muted);
+}
+
+.personal-info__control--select.has-value {
+  color: var(--pi-title);
+}
+
+.personal-info__control--select:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+  background: #f7faf9;
+}
+
+.personal-info__chevron {
+  position: absolute;
+  inset-inline-end: calc(18 / 16 * 1em);
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  pointer-events: none;
+}
+
+.personal-info__help {
+  position: absolute;
+  left: calc(699 / 1720 * 100%);
+  top: calc(706 / 871 * 100%);
+  width: calc(922 / 1720 * 100%);
+  margin: 0;
+  font-weight: 400;
+  font-size: calc(19 / 16 * 1em);
+  line-height: calc(31 / 19);
+  color: var(--pi-muted);
+  text-align: right;
+}
+
+.personal-info__hint {
+  position: absolute;
+  left: calc(971 / 1720 * 100%);
+  top: calc(771 / 871 * 100%);
+  width: calc(650 / 1720 * 100%);
+  margin: 0;
+  font-weight: 400;
+  font-size: calc(19 / 16 * 1em);
+  line-height: calc(31 / 19);
+  color: var(--pi-muted);
+  text-align: right;
+}
+
+.personal-info__next {
+  pointer-events: auto;
+  position: absolute;
+  z-index: 3;
+  left: calc(220 / 1720 * 100%);
+  top: calc(783 / 871 * 100%);
+  width: calc(160 / 1720 * 100%);
+  height: calc(54 / 871 * 100%);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: calc(23 / 16 * 1em);
+  line-height: 1;
+  cursor: pointer;
+  filter: drop-shadow(0px 2px 4px #d0d0d0);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, filter 0.15s ease;
+}
+
+.personal-info__next:hover {
+  background: #14574d;
+}
+
+.personal-info__next:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+@media (min-width: 721px) and (max-width: 1024px) {
+  .personal-info__title {
+    font-size: clamp(1.15rem, 1rem + 0.55vw, 1.6rem);
+  }
+
+  .personal-info__subtitle,
+  .personal-info__label,
+  .personal-info__control,
+  .personal-info__help,
+  .personal-info__hint,
+  .personal-info__next {
+    font-size: clamp(0.85rem, 0.78rem + 0.35vw, 1.1rem);
+  }
+
+  .personal-info__field {
+    height: auto;
+    gap: 0.45rem;
+  }
+
+  .personal-info__label,
+  .personal-info__control,
+  .personal-info__select-wrap {
+    flex: none;
+    height: auto;
+  }
+
+  .personal-info__control,
+  .personal-info__select-wrap .personal-info__control {
+    min-height: 44px;
+    height: auto;
+    padding-block: 0.55rem;
+  }
+
+  .personal-info__next {
+    min-height: 44px;
+    height: auto;
+    padding-block: 0.45rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .personal-info {
+    align-items: stretch;
+  }
+
+  .personal-info__scaler {
+    width: 100%;
+    min-height: 100dvh;
+  }
+
+  .personal-info__frame {
+    aspect-ratio: auto;
+    min-height: 100dvh;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1.5rem;
+  }
+
+  .personal-info__frame .app-navbar {
+    position: relative;
+    height: auto;
+  }
+
+  .personal-info__art {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: min(88vw, 360px);
+    height: auto;
+    aspect-ratio: 747 / 772;
+    margin: 0.5rem auto 0;
+    order: 6;
+    opacity: 0.9;
+  }
+
+  .personal-info__title,
+  .personal-info__subtitle,
+  .personal-info__help,
+  .personal-info__hint,
+  .personal-info__form,
+  .personal-info__field,
+  .personal-info__next {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+  }
+
+  .personal-info__title {
+    margin: 1.25rem 1rem 0.35rem;
+    font-size: clamp(1.35rem, 5.5vw, 1.85rem);
+    text-align: right;
+  }
+
+  .personal-info__subtitle {
+    margin: 0 1rem 1rem;
+    font-size: 1rem;
+  }
+
+  .personal-info__form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    padding: 0 1rem;
+    inset: auto;
+  }
+
+  .personal-info__field {
+    width: 100%;
+  }
+
+  .personal-info__control {
+    height: 52px;
+    font-size: 1rem;
+  }
+
+  .personal-info__label {
+    font-size: 1rem;
+  }
+
+  .personal-info__help,
+  .personal-info__hint {
+    margin: 0.85rem 1rem 0;
+    font-size: 0.95rem;
+  }
+
+  .personal-info__next {
+    width: min(100% - 2rem, 220px);
+    height: 52px;
+    margin: 1.1rem 1rem 0 auto;
+    font-size: 1.05rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .personal-info__next,
+  .app-navbar__link {
+    transition: none;
+  }
+}

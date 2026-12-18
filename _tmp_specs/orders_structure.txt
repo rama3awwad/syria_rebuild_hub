@@ -1,0 +1,167 @@
+Frame 10 | {'width': '1720px', 'height': '960px', 'background': '#FFFFFF', 'border-radius': '40px'}
+لوحة متابعة الطلبات | {'width': '1720px', 'height': '872px', 'left': '0px', 'top': '88px', 'background': '#FFFFFF'}
+إدارة الطلبات | {'width': '510px', 'height': '54px', 'left': '1110px', 'top': '36px', 'font-size': '34px', 'font-weight': '700'}
+identical to box height, or 159% | {'color': '#203F38'}
+تابع طلبات عملائك، من أول تواصل حتى تسليم العمل. | {'width': '720px', 'height': '30px', 'left': '900px', 'top': '94px', 'font-size': '18px', 'font-weight': '400'}
+identical to box height, or 167% | {'color': '#627A72'}
+حالة التوفر | {'width': '272px', 'height': '48px', 'left': '100px', 'top': '52px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '24px'}
+متاح | {'width': '8px', 'height': '8px', 'left': '240px', 'top': '20px', 'background': '#37B326', 'border-radius': '4px'}
+متاح لاستقبال الطلبات | {'width': '208px', 'height': '30px', 'left': '18px', 'top': '9px', 'font-size': '16px', 'font-weight': '600'}
+identical to box height, or 188% | {'color': '#17665A'}
+angle-small-down 1 | {'width': '25px', 'height': '26px', 'left': '126px', 'top': '65px'}
+Vector | {'left': '22.22%', 'top': '32.14%', 'background': '#17665A'}
+طلبات جديدة | {'width': '366px', 'height': '116px', 'left': '1254px', 'top': '150px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '18px'}
+طلبات جديدة | {'width': '222px', 'height': '30px', 'left': '120px', 'top': '18px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#627A72'}
+٣ | {'width': '80px', 'height': '56px', 'left': '24px', 'top': '20px', 'font-size': '38px', 'font-weight': '700'}
+identical to box height, or 147% | {'color': '#17665A'}
+بانتظار ردّك | {'width': '230px', 'height': '28px', 'left': '112px', 'top': '63px', 'font-size': '14px', 'font-weight': '400'}
+identical to box height, or 200% | {'color': '#17665A'}
+قيد التنفيذ | {'width': '366px', 'height': '116px', 'left': '868px', 'top': '151px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '18px'}
+قيد التنفيذ | {'width': '222px', 'height': '30px', 'left': '120px', 'top': '18px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#627A72'}
+٤ | {'width': '80px', 'height': '56px', 'left': '24px', 'top': '20px', 'font-size': '38px', 'font-weight': '700'}
+identical to box height, or 147% | {'color': '#203F38'}
+أعمال تتابعها الآن | {'width': '230px', 'height': '28px', 'left': '112px', 'top': '63px', 'font-size': '14px', 'font-weight': '400'}
+identical to box height, or 200% | {'color': '#627A72'}
+طلبات مكتملة | {'width': '366px', 'height': '116px', 'left': '477px', 'top': '155px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '18px'}
+طلبات مكتملة | {'width': '222px', 'height': '30px', 'left': '120px', 'top': '18px', 'font-size': '18px', 'font-weight': '500'}
+identical to box height, or 167% | {'color': '#627A72'}
+٣ | {'width': '80px', 'height': '56px', 'left': '24px', 'top': '20px', 'font-size': '38px', 'font-weight': '700'}
+identical to box height, or 147% | {'color': '#203F38'}
+تم تسليمها للعملاء | {'width': '230px', 'height': '28px', 'left': '112px', 'top': '63px', 'font-size': '14px', 'font-weight': '400'}
+identical to box height, or 200% | {'color': '#627A72'}
+الطلبات الواردة ومراحل المتابعة | {'width': '1144px', 'height': '526px', 'left': '476px', 'top': '294px', 'background': '#F0F6F4', 'border': '1px solid #FFFFFF', 'border-radius': '20px'}
+طلبات الخدمة | {'width': '244px', 'height': '42px', 'left': '876px', 'top': '16px', 'font-size': '24px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#203F38'}
+تصفية الطلبات حسب المرحلة | {'width': '1096px', 'height': '44px', 'left': '24px', 'top': '74px'}
+فاصل | {'width': '1096px', 'height': '1px', 'left': '0px', 'top': '43px', 'background': '#FFFFFF'}
+الكل  ١٢ | {'width': '146px', 'height': '30px', 'left': '950px', 'top': '4px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 188% | {'color': '#17665A'}
+التبويب الحالي | {'width': '146px', 'height': '3px', 'left': '950px', 'top': '41px', 'background': '#17665A', 'border-radius': '1.5px'}
+جديدة  ٣ | {'width': '146px', 'height': '30px', 'left': '784px', 'top': '4px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 188% | {'color': '#627A72'}
+قيد التنفيذ  ٤ | {'width': '213px', 'height': '30px', 'left': '571px', 'top': '-2px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 188% | {'color': '#627A72'}
+مكتملة  ٣ | {'width': '171px', 'height': '30px', 'left': '409px', 'top': '-2px', 'font-size': '16px', 'font-weight': '500'}
+identical to box height, or 188% | {'color': '#627A72'}
+البحث في الطلبات | {'width': '550px', 'height': '44px', 'left': '570px', 'top': '136px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+ابحث باسم العميل أو رقم الطلب | {'width': '514px', 'height': '30px', 'left': '18px', 'top': '7px', 'font-size': '15px', 'font-weight': '400'}
+identical to box height, or 200% | {'color': '#627A72'}
+كل الخدمات | {'width': '172px', 'height': '44px', 'left': '382px', 'top': '136px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+كل الخدمات | {'width': '152px', 'height': '28px', 'left': '10px', 'top': '8px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+الأحدث أولاً | {'width': '172px', 'height': '44px', 'left': '194px', 'top': '136px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+الأحدث أولاً | {'width': '152px', 'height': '28px', 'left': '10px', 'top': '8px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+عناوين الأعمدة | {'width': '1142px', 'height': '40px', 'left': '1px', 'top': '198px', 'background': '#FFFFFF', 'box-shadow': '0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25)'}
+الطلب والخدمة | {'width': '270px', 'height': '28px', 'left': '846px', 'top': '6px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 200% | {'color': '#627A72'}
+صاحب الطلب | {'width': '101px', 'height': '28px', 'left': '661px', 'top': '6px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 200% | {'color': '#627A72'}
+حالة الطلب | {'width': '131px', 'height': '28px', 'left': '388px', 'top': '6px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 200% | {'color': '#627A72'}
+تاريخ الاستلام | {'width': '156px', 'height': '28px', 'left': '204px', 'top': '6px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 200% | {'color': '#627A72'}
+REQ-1048 / دهان شقة سكنية | {'width': '1142px', 'height': '60px', 'left': '1px', 'top': '238px', 'background': '#F0F6F4'}
+دهان شقة سكنية | {'width': '272px', 'height': '28px', 'left': '844px', 'top': '4px', 'font-size': '17px', 'font-weight': '600'}
+identical to box height, or 165% | {'color': '#203F38'}
+أحمد أبو سالم | {'width': '181px', 'height': '28px', 'left': '588px', 'top': '3px', 'font-size': '16px', 'font-weight': '600'}
+identical to box height, or 175% | {'color': '#203F38'}
+غزة · الرمال | {'width': '73px', 'height': '22px', 'left': '690px', 'top': '31px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+طلب جديد | {}
+Auto layout | {'width': '170px', 'height': '27px', 'left': '401px', 'top': '18px', 'padding': '0px', 'background': '#FBF4E7', 'border-radius': '13.5px', 'display': 'flex', 'flex-direction': 'row'}
+طلب جديد | {'width': '158px', 'height': '24px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 171% | {'color': '#92651B'}
+Inside auto layout | {}
+اليوم، ١٠:٣٠ ص | {'width': '164px', 'height': '28px', 'left': '198px', 'top': '4px', 'font-size': '14px', 'font-weight': '500'}
+identical to box height, or 200% | {'color': '#203F38'}
+منذ ساعتين | {'width': '164px', 'height': '22px', 'left': '198px', 'top': '32px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+عرض الطلب | {'width': '146px', 'height': '40px', 'left': '24px', 'top': '6px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+عرض الطلب | {'width': '126px', 'height': '28px', 'left': '10px', 'top': '6px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+REQ-1045 / صيانة تمديدات المياه | {'width': '1142px', 'height': '60px', 'left': '1px', 'top': '298px'}
+فاصل | {'width': '1094px', 'height': '1px', 'left': '24px', 'top': '0px', 'background': '#FFFFFF'}
+صيانة تمديدات المياه | {'width': '272px', 'height': '28px', 'left': '844px', 'top': '4px', 'font-size': '17px', 'font-weight': '600'}
+identical to box height, or 165% | {'color': '#203F38'}
+محمود النجار | {'width': '181px', 'height': '28px', 'left': '588px', 'top': '3px', 'font-size': '16px', 'font-weight': '600'}
+identical to box height, or 175% | {'color': '#203F38'}
+غزة · تل الهوى | {'width': '78px', 'height': '22px', 'left': '685px', 'top': '31px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+بانتظار التأكيد | {}
+Auto layout | {'width': '170px', 'height': '27px', 'left': '401px', 'top': '20px', 'padding': '0px', 'background': '#F0F3F6', 'border-radius': '13.5px', 'display': 'flex', 'flex-direction': 'row'}
+بانتظار التأكيد | {'width': '158px', 'height': '24px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 171% | {'color': '#5B6D7D'}
+Inside auto layout | {}
+أمس، ٣:١٥ م | {'width': '164px', 'height': '28px', 'left': '198px', 'top': '4px', 'font-size': '14px', 'font-weight': '500'}
+identical to box height, or 200% | {'color': '#203F38'}
+٢٦ نوفمبر | {'width': '164px', 'height': '22px', 'left': '198px', 'top': '32px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+عرض الطلب | {'width': '146px', 'height': '40px', 'left': '24px', 'top': '10px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+عرض الطلب | {'width': '126px', 'height': '28px', 'left': '10px', 'top': '6px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+REQ-1039 / تركيب بلاط أرضيات | {'width': '1142px', 'height': '60px', 'left': '1px', 'top': '358px'}
+فاصل | {'width': '1094px', 'height': '1px', 'left': '24px', 'top': '0px', 'background': '#FFFFFF'}
+تركيب بلاط أرضيات | {'width': '272px', 'height': '28px', 'left': '844px', 'top': '4px', 'font-size': '17px', 'font-weight': '600'}
+identical to box height, or 165% | {'color': '#203F38'}
+سارة حمدان | {'width': '181px', 'height': '28px', 'left': '588px', 'top': '3px', 'font-size': '16px', 'font-weight': '600'}
+identical to box height, or 175% | {'color': '#203F38'}
+غزة · النصر | {'width': '60px', 'height': '22px', 'left': '703px', 'top': '31px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+قيد التنفيذ | {}
+Auto layout | {'width': '170px', 'height': '27px', 'left': '401px', 'top': '17px', 'padding': '0px', 'background': '#F0F7F4', 'border-radius': '13.5px', 'display': 'flex', 'flex-direction': 'row'}
+قيد التنفيذ | {'width': '158px', 'height': '24px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 171% | {'color': '#17665A'}
+Inside auto layout | {}
+٢٤ نوفمبر | {'width': '164px', 'height': '28px', 'left': '198px', 'top': '4px', 'font-size': '14px', 'font-weight': '500'}
+identical to box height, or 200% | {'color': '#203F38'}
+منذ ٣ أيام | {'width': '164px', 'height': '22px', 'left': '198px', 'top': '32px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+عرض الطلب | {'width': '146px', 'height': '40px', 'left': '24px', 'top': '10px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+عرض الطلب | {'width': '126px', 'height': '28px', 'left': '10px', 'top': '6px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+REQ-1032 / دهان غرفة معيشة | {'width': '1142px', 'height': '60px', 'left': '1px', 'top': '418px'}
+فاصل | {'width': '1094px', 'height': '1px', 'left': '24px', 'top': '0px', 'background': '#FFFFFF'}
+دهان غرفة معيشة | {'width': '272px', 'height': '28px', 'left': '844px', 'top': '4px', 'font-size': '17px', 'font-weight': '600'}
+identical to box height, or 165% | {'color': '#203F38'}
+خالد المصري | {'width': '181px', 'height': '28px', 'left': '588px', 'top': '3px', 'font-size': '16px', 'font-weight': '600'}
+identical to box height, or 175% | {'color': '#203F38'}
+غزة · الصبرة | {'width': '63px', 'height': '22px', 'left': '706px', 'top': '31px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+مكتمل | {}
+Auto layout | {'width': '170px', 'height': '27px', 'left': '401px', 'top': '18px', 'padding': '0px', 'background': '#F0F7F4', 'border-radius': '13.5px', 'display': 'flex', 'flex-direction': 'row'}
+مكتمل | {'width': '158px', 'height': '24px', 'font-size': '14px', 'font-weight': '600'}
+identical to box height, or 171% | {'color': '#17665A'}
+Inside auto layout | {}
+٢٢ نوفمبر | {'width': '164px', 'height': '28px', 'left': '198px', 'top': '4px', 'font-size': '14px', 'font-weight': '500'}
+identical to box height, or 200% | {'color': '#203F38'}
+منذ ٥ أيام | {'width': '164px', 'height': '22px', 'left': '198px', 'top': '32px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 183% | {'color': '#627A72'}
+عرض الطلب | {'width': '146px', 'height': '40px', 'left': '24px', 'top': '10px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'border-radius': '12px'}
+عرض الطلب | {'width': '126px', 'height': '28px', 'left': '10px', 'top': '6px', 'font-size': '16px', 'font-weight': '700'}
+identical to box height, or 175% | {'color': '#17665A'}
+فاصل | {'width': '1096px', 'height': '1px', 'left': '24px', 'top': '478px', 'background': '#FFFFFF'}
+تُعرض الطلبات المطابقة لخدماتك المسجّلة فقط | {'width': '416px', 'height': '24px', 'left': '704px', 'top': '487px', 'font-size': '12px', 'font-weight': '400'}
+identical to box height, or 200% | {'color': '#627A72'}
+Rectangle 36 | {'width': '1720px', 'height': '87px', 'left': '0px', 'top': '0px', 'background': '#FFFFFF', 'border': '1px solid #FFFFFF', 'box-shadow': '0px 0px 1px 1px #D0D0D0'}
+Rectangle 37 | {'width': '137px', 'height': '55px', 'left': '803px', 'top': '20px', 'background': '#F0F7F4', 'border-radius': '28px'}
+طلباتي | {'width': '71px', 'height': '40px', 'left': '836px', 'top': '28px', 'font-size': '25px', 'font-weight': '500'}
+identical to box height, or 160% | {'color': '#17665A', 'display': 'flex'}
+الرئيسية | {'width': '74px', 'height': '40px', 'left': '1321px', 'top': '28px', 'font-size': '23px', 'font-weight': '500'}
+identical to box height, or 174% | {'color': '#627570', 'display': 'flex'}
+إعمار | {'width': '57px', 'height': '40px', 'left': '1505px', 'top': '30px', 'font-size': '25px', 'font-weight': '700'}
+identical to box height, or 160% | {'color': '#000000', 'display': 'flex'}
+لوحة GIS | {'width': '84px', 'height': '40px', 'left': '620px', 'top': '27px', 'font-size': '23px', 'font-weight': '500'}
+identical to box height, or 174% | {'color': '#627570', 'display': 'flex'}
+ملفي الشخصي | {'width': '147px', 'height': '40px', 'left': '1081px', 'top': '28px', 'font-size': '23px', 'font-weight': '500'}
+identical to box height, or 174% | {'color': '#627A72', 'display': 'flex'}
+Rectangle 38 | {'width': '48px', 'height': '44px', 'left': '1573px', 'top': '22px', 'background': '#17665A', 'border-radius': '5px'}
+Group | {'left': '92.03%', 'top': '3.12%'}
+Vector | {'left': '92.03%', 'top': '3.12%', 'background': '#FFFFFF'}
+حساب مقدم الخدمة | {'width': '242px', 'height': '54px', 'left': '100px', 'top': '17px'}
+ورشة المعلم | {'width': '172px', 'height': '28px', 'left': '58px', 'top': '0px', 'font-size': '17px', 'font-weight': '700'}
+identical to box height, or 165% | {'color': '#203F38'}
+حساب مقدم خدمة | {'width': '172px', 'height': '22px', 'left': '58px', 'top': '28px', 'font-size': '13px', 'font-weight': '400'}
+identical to box height, or 169% | {'color': '#627A72'}

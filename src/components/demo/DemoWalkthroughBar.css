@@ -1,0 +1,173 @@
+.demo-walkthrough {
+  --demo-walkthrough-space: 132px;
+  position: fixed;
+  z-index: 1200;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  top: auto;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  direction: rtl;
+}
+
+.demo-walkthrough.is-collapsed {
+  --demo-walkthrough-space: 64px;
+}
+
+.demo-walkthrough__inner {
+  pointer-events: auto;
+  width: min(920px, 100%);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(247, 250, 248, 0.97);
+  border: 1px solid #c7d8d0;
+  box-shadow: 0 14px 36px rgba(20, 43, 33, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+.demo-walkthrough.is-collapsed .demo-walkthrough__meta {
+  display: none;
+}
+
+.demo-walkthrough.is-collapsed .demo-walkthrough__inner {
+  width: auto;
+  padding: 8px 10px;
+  align-items: center;
+}
+
+.demo-walkthrough__meta {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.demo-walkthrough__eyebrow {
+  margin: 0 0 4px;
+  font-family: "Cairo", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #17665a;
+}
+
+.demo-walkthrough__title {
+  margin: 0 0 4px;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #14362e;
+}
+
+.demo-walkthrough__speaker {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: #4d655c;
+}
+
+.demo-walkthrough__controls {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.demo-walkthrough__count {
+  margin: 0 4px 0 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #17665a;
+}
+
+.demo-walkthrough__btn {
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid #b7ccc3;
+  background: #fff;
+  color: #14362e;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.demo-walkthrough__btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.demo-walkthrough__btn--primary {
+  background: #17665a;
+  border-color: #17665a;
+  color: #fff;
+}
+
+.demo-walkthrough__btn--ghost {
+  background: transparent;
+}
+
+.demo-walkthrough__btn:focus-visible {
+  outline: 3px solid #17665a;
+  outline-offset: 2px;
+}
+
+/* Leave scroll room under modals/pages while the bar sits at the bottom. */
+body.emaar-walkthrough-active {
+  --demo-walkthrough-space: 132px;
+  scroll-padding-bottom: var(--demo-walkthrough-space);
+}
+
+body.emaar-walkthrough-active.is-walkthrough-collapsed {
+  --demo-walkthrough-space: 72px;
+}
+
+body.emaar-walkthrough-active .home-page__rating-overlay,
+body.emaar-walkthrough-active .home-page__modal {
+  align-items: flex-start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-top: 16px;
+  padding-bottom: calc(var(--demo-walkthrough-space) + 24px);
+}
+
+body.emaar-walkthrough-active .home-page__rating-dialog,
+body.emaar-walkthrough-active .home-page__modal-dialog {
+  margin-top: 0;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+/* On short screens let the overlay scroll the full dialog above the bar. */
+body.emaar-walkthrough-active .home-page__rating-dialog {
+  max-height: none;
+}
+
+@media (max-width: 720px) {
+  .demo-walkthrough {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    top: auto;
+  }
+
+  .demo-walkthrough__inner {
+    padding: 12px;
+  }
+
+  .demo-walkthrough:not(.is-collapsed) .demo-walkthrough__controls {
+    width: 100%;
+  }
+
+  .demo-walkthrough:not(.is-collapsed) .demo-walkthrough__btn {
+    flex: 1 1 auto;
+  }
+}
